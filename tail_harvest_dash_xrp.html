@@ -65,16 +65,16 @@ details.sub[open] summary::before { content: "▼ "; }
 </script>
 </head>
 <body>
-<div style="background:#1a2030;padding:8px 14px;border-radius:4px;margin-bottom:12px;color:#ffb000;font-size:12px;">STATIC SNAPSHOT (venue: PAPER_US, scope: XRP) &middot; generated 2026-12-19 23:37:13 UTC &middot; auto-refresh every 2 minutes</div>
+<div style="background:#1a2030;padding:8px 14px;border-radius:4px;margin-bottom:12px;color:#ffb000;font-size:12px;">STATIC SNAPSHOT (venue: PAPER, scope: XRP) &middot; generated 2026-12-19 23:37:21 UTC &middot; auto-refresh every 2 minutes</div>
 <h1>Tail-Harvest Multi-Bot Dashboard</h1>
-<div class="meta">Refreshes every 5s · 2026-12-19T23:37:13+00:00 · Venue: <b>PAPER_US</b> · Scope filter: <b>XRP</b></div>
+<div class="meta">Refreshes every 5s · 2026-12-19T23:37:18+00:00 · Venue: <b>PAPER</b> · Scope filter: <b>XRP</b></div>
 
-<div class="scope-nav venue-nav"><span style="color:#6a7684;font-size:10px;margin-right:8px;">VENUE:</span><a class="" href="tail_harvest_dash_xrp.html">PAPER .com</a><a class="active" href="/?scope=xrp&venue=paper_us">PAPER .us</a><a class="" href="tail_harvest_dash_live_xrp.html">LIVE .us</a></div>
-<div class="venue-banner paper_us">
-<b>PAPER .us</b> — simulated fills on polymarket.us (same gates as live, no real orders). Ledger: <code>btc_updown_93_us_paper_ledger.csv</code>. Compare against LIVE .us to measure fill rate.
+<div class="scope-nav venue-nav"><span style="color:#6a7684;font-size:10px;margin-right:8px;">VENUE:</span><a class="active" href="tail_harvest_dash_xrp.html">PAPER .com</a><a class="" href="tail_harvest_dash_paper_us_xrp.html">PAPER .us</a><a class="" href="tail_harvest_dash_live_xrp.html">LIVE .us</a></div>
+<div class="venue-banner ">
+<b>PAPER .com</b> — simulated fills on polymarket.com. No real money at risk.
 </div>
 
-<div class="scope-nav"><a class="" href="/?venue=paper_us">ALL</a><a class="" href="/?scope=btc&venue=paper_us">BTC</a><a class="" href="/?scope=eth&venue=paper_us">ETH</a><a class="active" href="/?scope=xrp&venue=paper_us">XRP</a><a class="" href="/?scope=hype&venue=paper_us">HYPE</a><a class="" href="/?scope=bnb&venue=paper_us">BNB</a><a class="" href="/?scope=doge&venue=paper_us">DOGE</a><a class="" href="/?scope=sol&venue=paper_us">SOL</a><a class="" href="/?scope=nba&venue=paper_us">NBA</a><a class="" href="/?scope=nfl&venue=paper_us">NFL</a></div>
+<div class="scope-nav"><a class="" href="tail_harvest_dash.html">ALL</a><a class="" href="tail_harvest_dash_btc.html">BTC</a><a class="" href="tail_harvest_dash_eth.html">ETH</a><a class="active" href="tail_harvest_dash_xrp.html">XRP</a><a class="" href="tail_harvest_dash_hype.html">HYPE</a><a class="" href="tail_harvest_dash_bnb.html">BNB</a><a class="" href="tail_harvest_dash_doge.html">DOGE</a><a class="" href="tail_harvest_dash_sol.html">SOL</a><a class="" href="tail_harvest_dash_nba.html">NBA</a><a class="" href="tail_harvest_dash_nfl.html">NFL</a></div>
 
 <div class="summary" style="border:1px solid #4ade80;">
   <div style="color:#4ade80;font-size:11px;text-transform:uppercase;margin-bottom:6px;">
@@ -100,15 +100,15 @@ details.sub[open] summary::before { content: "▼ "; }
 
 <h2>Bots</h2>
 
-<details class="bot-card" id="bot-updown_us_paper" open>
-  <summary>BTC/ETH/XRP/HYPE/BNB/DOGE/SOL — Up/Down 93%  —  PAPER on polymarket.us <span class="status dead">NOT RUNNING</span></summary>
+<details class="bot-card" id="bot-updown" open>
+  <summary>BTC/ETH/XRP/HYPE/BNB/DOGE/SOL — Up/Down 93% <span class="status ">PID 30452</span></summary>
   
 <div style="font-size:11px;color:#6a7684;margin-top:4px;">
   Band: <b style="color:#4ade80">0.93-0.94</b>  ·  Stake: <b>$25.00</b>
     ·  Δ: BTC=$18 · ETH=$3.6 · HYPE=$0.54 · SOL=$0.45 · BNB=$3.6 · XRP=$0.0054 · DOGE=$0.00036
 </div>
   <div class="tiles">
-    <div><div class="meta">Windows watched</div><div class="big">2</div></div>
+    <div><div class="meta">Windows watched</div><div class="big">155</div></div>
     <div><div class="meta">Bets taken</div><div class="big">0</div></div>
     <div><div class="meta">% taken</div><div class="big">0.0%</div></div>
     <div><div class="meta">W-L</div><div class="big">0-0</div></div>
@@ -123,20 +123,163 @@ details.sub[open] summary::before { content: "▼ "; }
     <tbody><tr><td colspan=10 style='color:#555'>(no bets yet for scope=xrp)</td></tr></tbody>
   </table></div>
 
-  <details class="sub" id="scope-updown_us_paper"><summary>By-scope breakdown (0 entries)</summary>
+  <details class="sub" id="scope-updown"><summary>By-scope breakdown (0 entries)</summary>
     <table><thead><tr><th>Scope</th><th class=num>Bets</th><th class=num>W-L</th><th class=num>WR</th><th class=num>PnL $</th><th class=num>ROI</th></tr></thead>
     <tbody><tr><td colspan=6>(no data)</td></tr></tbody></table>
   </details>
 
-  <details class="sub" id="obs-updown_us_paper"><summary>Recent observations (2 ticks, scope XRP)</summary>
+  <details class="sub" id="obs-updown"><summary>Recent observations (250 ticks, scope XRP)</summary>
     <div class="table-wrap"><table>
       <thead><tr><th>Time</th><th>Market</th><th class=num>Elapsed</th><th class=num>Spot</th><th class=num>Target</th><th class=num>Δ</th><th class=num>UP</th><th class=num>DN</th><th>Gates</th><th>State</th></tr></thead>
-      <tbody><tr class=''><td>23:31:46</td><td>xrp-15m</td><td class=num>106</td><td class=num>0.7928</td><td class=num>0.7928</td><td class=num>0.0</td><td class=num></td><td class=num></td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
-<tr class=''><td>23:31:46</td><td>xrp-5m</td><td class=num>105</td><td class=num>0.7928</td><td class=num>0.7928</td><td class=num>0.0</td><td class=num></td><td class=num></td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr></tbody>
+      <tbody><tr class=''><td>23:31:16</td><td>xrp-15m</td><td class=num>71</td><td class=num>0.7926</td><td class=num>0.7926</td><td class=num>0.0</td><td class=num>0.4</td><td class=num>0.62</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:31:11</td><td>xrp-5m</td><td class=num>68</td><td class=num>0.7928</td><td class=num>0.7928</td><td class=num>0.0</td><td class=num>0.26</td><td class=num>0.75</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:30:25</td><td>xrp-15m</td><td class=num>22</td><td class=num>0.7932</td><td class=num>0.7932</td><td class=num>0.0</td><td class=num>0.47</td><td class=num>0.55</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:30:22</td><td>xrp-5m</td><td class=num>19</td><td class=num>0.7932</td><td class=num>0.7932</td><td class=num>0.0</td><td class=num>0.43</td><td class=num>0.58</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:25:05</td><td>xrp-15m</td><td class=num>602</td><td class=num>0.7929</td><td class=num>0.7927</td><td class=num>0.0002</td><td class=num>0.28</td><td class=num>0.77</td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:25:02</td><td>xrp-5m</td><td class=num>0</td><td class=num>0.7929</td><td class=num>0.7929</td><td class=num>0.0</td><td class=num>0.52</td><td class=num>0.65</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:19:38</td><td>xrp-15m</td><td class=num>275</td><td class=num>0.7927</td><td class=num>0.7927</td><td class=num>0.0</td><td class=num>0.4</td><td class=num>0.63</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:19:35</td><td>xrp-5m</td><td class=num>272</td><td class=num>0.7929</td><td class=num>0.7929</td><td class=num>0.0</td><td class=num>0.001</td><td class=num></td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
+<tr class=''><td>23:14:22</td><td>xrp-15m</td><td class=num>860</td><td class=num>0.793</td><td class=num>0.794</td><td class=num>-0.001</td><td class=num>0.001</td><td class=num></td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
+<tr class=''><td>23:14:20</td><td>xrp-5m</td><td class=num>257</td><td class=num>0.7931</td><td class=num>0.7931</td><td class=num>0.0</td><td class=num>0.002</td><td class=num></td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
+<tr class=''><td>23:09:23</td><td>xrp-15m</td><td class=num>561</td><td class=num>0.7936</td><td class=num>0.794</td><td class=num>-0.0004</td><td class=num>0.19</td><td class=num>0.81</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:09:21</td><td>xrp-5m</td><td class=num>259</td><td class=num>0.7936</td><td class=num>0.7936</td><td class=num>0.0</td><td class=num>0.08</td><td class=num>0.95</td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#4ade80'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:03:38</td><td>xrp-15m</td><td class=num>215</td><td class=num>0.794</td><td class=num>0.794</td><td class=num>0.0</td><td class=num>0.3</td><td class=num>0.71</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:03:35</td><td>xrp-5m</td><td class=num>212</td><td class=num>0.7942</td><td class=num>0.7942</td><td class=num>0.0</td><td class=num>0.06</td><td class=num>0.95</td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#4ade80'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>22:57:44</td><td>xrp-15m</td><td class=num>761</td><td class=num>0.7944</td><td class=num>0.7948</td><td class=num>-0.0004</td><td class=num>0.07</td><td class=num>0.95</td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#4ade80'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>22:57:41</td><td>xrp-5m</td><td class=num>158</td><td class=num>0.7943</td><td class=num>0.7943</td><td class=num>0.0</td><td class=num>0.36</td><td class=num>0.64</td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>22:52:11</td><td>xrp-15m</td><td class=num>429</td><td class=num>0.795</td><td class=num>0.7948</td><td class=num>0.0002</td><td class=num>0.65</td><td class=num>0.38</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>22:52:09</td><td>xrp-5m</td><td class=num>126</td><td class=num>0.795</td><td class=num>0.795</td><td class=num>0.0</td><td class=num>0.68</td><td class=num>0.4</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>22:46:31</td><td>xrp-15m</td><td class=num>87</td><td class=num>0.7948</td><td class=num>0.7948</td><td class=num>0.0</td><td class=num>0.38</td><td class=num>0.63</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>22:46:27</td><td>xrp-5m</td><td class=num>84</td><td class=num>0.7948</td><td class=num>0.7948</td><td class=num>0.0</td><td class=num>0.33</td><td class=num>0.71</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>22:40:54</td><td>xrp-15m</td><td class=num>651</td><td class=num>0.7942</td><td class=num>0.7942</td><td class=num>0.0</td><td class=num>0.77</td><td class=num>0.25</td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>22:40:51</td><td>xrp-5m</td><td class=num>48</td><td class=num>0.7942</td><td class=num>0.7942</td><td class=num>0.0</td><td class=num>0.93</td><td class=num>0.08</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>22:35:13</td><td>xrp-15m</td><td class=num>310</td><td class=num>0.7942</td><td class=num>0.7942</td><td class=num>0.0</td><td class=num>0.66</td><td class=num>0.32</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>22:35:10</td><td>xrp-5m</td><td class=num>6</td><td class=num>0.7942</td><td class=num>0.7942</td><td class=num>0.0</td><td class=num>0.47</td><td class=num>0.56</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>22:28:48</td><td>xrp-15m</td><td class=num>824</td><td class=num>0.7939</td><td class=num>0.7939</td><td class=num>0.0</td><td class=num>0.999</td><td class=num>0.002</td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>22:28:44</td><td>xrp-5m</td><td class=num>221</td><td class=num>0.7939</td><td class=num>0.7939</td><td class=num>0.0</td><td class=num>0.84</td><td class=num>0.17</td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>22:27:54</td><td>xrp-15m</td><td class=num>771</td><td class=num>0.7937</td><td class=num>0.7928</td><td class=num>0.0009</td><td class=num>0.993</td><td class=num>0.01</td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>22:27:51</td><td>xrp-5m</td><td class=num>168</td><td class=num>0.7937</td><td class=num>0.7937</td><td class=num>0.0</td><td class=num>0.46</td><td class=num>0.61</td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>22:22:14</td><td>xrp-15m</td><td class=num>432</td><td class=num>0.7939</td><td class=num>0.7928</td><td class=num>0.0011</td><td class=num>0.88</td><td class=num>0.13</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>22:22:12</td><td>xrp-5m</td><td class=num>129</td><td class=num>0.7939</td><td class=num>0.7939</td><td class=num>0.0</td><td class=num>0.95</td><td class=num>0.06</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr></tbody>
     </table></div>
   </details>
 
-  <details class="sub" id="wouldbet-updown_us_paper"><summary>Would-have-bet events (0 in scope)</summary>
+  <details class="sub" id="wouldbet-updown"><summary>Would-have-bet events (0 in scope)</summary>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Time</th><th>Market</th><th>Side</th><th class=num>Δ</th><th class=num>Spot</th><th class=num>Target</th><th class=num>Fav ask</th></tr></thead>
+      <tbody><tr><td colspan=7 style='color:#555'>(no would-bet events in scope=xrp)</td></tr></tbody>
+    </table></div>
+  </details>
+</details>
+
+<details class="bot-card" id="bot-strike" >
+  <summary>Polymarket Crypto Multi-Strike 93% <span class="status ">PID 11532</span></summary>
+  
+<div style="font-size:11px;color:#6a7684;margin-top:4px;">
+  Band: <b style="color:#4ade80">0.93-0.97</b>  ·  Stake: <b>$25.00</b>
+    ·  Δ: BTC=$500 · ETH=$25 · SOL=$3 · XRP=$0.03
+</div>
+  <div class="tiles">
+    <div><div class="meta">Windows watched</div><div class="big">73</div></div>
+    <div><div class="meta">Bets taken</div><div class="big">0</div></div>
+    <div><div class="meta">% taken</div><div class="big">0.0%</div></div>
+    <div><div class="meta">W-L</div><div class="big">0-0</div></div>
+    <div><div class="meta">Win rate</div><div class="big">—</div></div>
+    <div><div class="meta">PnL $</div><div class="big ">+0.00</div></div>
+    <div><div class="meta">ROI</div><div class="big ">—</div></div>
+  </div>
+
+  <h3>Last 10 bets (scope: XRP)</h3>
+  <div class=table-wrap><table>
+    <thead><tr><th>Time</th><th>Coin</th><th>Market</th><th>Side</th><th class=num>Target/Strike</th><th class=num>Δ</th><th class=num>Entry</th><th class=num>Shares</th><th>Exit</th><th>Won</th><th class=num>PnL $</th></tr></thead>
+    <tbody><tr><td colspan=10 style='color:#555'>(no bets yet for scope=xrp)</td></tr></tbody>
+  </table></div>
+
+  <details class="sub" id="scope-strike"><summary>By-scope breakdown (0 entries)</summary>
+    <table><thead><tr><th>Scope</th><th class=num>Bets</th><th class=num>W-L</th><th class=num>WR</th><th class=num>PnL $</th><th class=num>ROI</th></tr></thead>
+    <tbody><tr><td colspan=6>(no data)</td></tr></tbody></table>
+  </details>
+
+  <details class="sub" id="obs-strike"><summary>Recent observations (722 ticks, scope XRP)</summary>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Time</th><th>Market</th><th class=num>Elapsed</th><th class=num>Spot</th><th class=num>Target</th><th class=num>Δ</th><th class=num>UP</th><th class=num>DN</th><th>Gates</th><th>State</th></tr></thead>
+      <tbody><tr class=''><td>23:37:14</td><td>xrp-strike-1</td><td class=num>23798</td><td class=num>0.7936</td><td class=num>1.3</td><td class=num>-0.5064000000000001</td><td class=num>0.022</td><td class=num>0.998</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:37:12</td><td>xrp-strike-1</td><td class=num>23795</td><td class=num>0.7936</td><td class=num>1.2</td><td class=num>-0.4064</td><td class=num>0.025</td><td class=num>0.998</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:37:09</td><td>xrp-strike-1</td><td class=num>23793</td><td class=num>0.7936</td><td class=num>1.1</td><td class=num>-0.3064000000000001</td><td class=num>0.023</td><td class=num>0.998</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:37:07</td><td>xrp-strike-1</td><td class=num>23790</td><td class=num>0.7936</td><td class=num>1.0</td><td class=num>-0.20640000000000003</td><td class=num>0.033</td><td class=num>0.997</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:37:04</td><td>xrp-strike-0</td><td class=num>23788</td><td class=num>0.7936</td><td class=num>0.9</td><td class=num>-0.10640000000000005</td><td class=num>0.1</td><td class=num>0.95</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#4ade80'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:37:02</td><td>xrp-strike-0</td><td class=num>23785</td><td class=num>0.7936</td><td class=num>0.8</td><td class=num>-0.006400000000000072</td><td class=num>0.48</td><td class=num>0.57</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:36:59</td><td>xrp-strike-0</td><td class=num>23782</td><td class=num>0.7936</td><td class=num>0.7</td><td class=num>0.09360000000000002</td><td class=num>0.94</td><td class=num>0.11</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#4ade80'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:36:56</td><td>xrp-strike-0</td><td class=num>23779</td><td class=num>0.7934</td><td class=num>0.6</td><td class=num>0.19340000000000002</td><td class=num>0.999</td><td class=num>0.03</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:36:53</td><td>xrp-strike-0</td><td class=num>23776</td><td class=num>0.7934</td><td class=num>0.5</td><td class=num>0.2934</td><td class=num>0.999</td><td class=num>0.022</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:36:50</td><td>xrp-strike-0</td><td class=num>23772</td><td class=num>0.7934</td><td class=num>0.4</td><td class=num>0.39339999999999997</td><td class=num>0.999</td><td class=num>0.024</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:36:46</td><td>xrp-strike-0</td><td class=num>23769</td><td class=num>0.7934</td><td class=num>0.3</td><td class=num>0.4934</td><td class=num>0.999</td><td class=num>0.027</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:35:32</td><td>xrp-strike-1</td><td class=num>110099</td><td class=num>0.7936</td><td class=num>1.3</td><td class=num>-0.5064000000000001</td><td class=num>0.021</td><td class=num>0.998</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:35:29</td><td>xrp-strike-1</td><td class=num>110097</td><td class=num>0.7936</td><td class=num>1.2</td><td class=num>-0.4064</td><td class=num>0.022</td><td class=num>0.998</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:35:27</td><td>xrp-strike-1</td><td class=num>110095</td><td class=num>0.7936</td><td class=num>1.1</td><td class=num>-0.3064000000000001</td><td class=num>0.023</td><td class=num>0.998</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:35:25</td><td>xrp-strike-1</td><td class=num>110093</td><td class=num>0.7936</td><td class=num>1.0</td><td class=num>-0.20640000000000003</td><td class=num>0.03</td><td class=num>0.997</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:35:23</td><td>xrp-strike-0</td><td class=num>110091</td><td class=num>0.7936</td><td class=num>0.9</td><td class=num>-0.10640000000000005</td><td class=num>0.087</td><td class=num>0.94</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#4ade80'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:35:21</td><td>xrp-strike-0</td><td class=num>110087</td><td class=num>0.7938</td><td class=num>0.8</td><td class=num>-0.006200000000000094</td><td class=num>0.47</td><td class=num>0.58</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:35:17</td><td>xrp-strike-0</td><td class=num>110085</td><td class=num>0.7936</td><td class=num>0.7</td><td class=num>0.09360000000000002</td><td class=num>0.94</td><td class=num>0.1</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#4ade80'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:35:03</td><td>xrp-strike-1</td><td class=num>196474</td><td class=num>0.7936</td><td class=num>1.3</td><td class=num>-0.5064000000000001</td><td class=num>0.021</td><td class=num>0.998</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:35:02</td><td>xrp-strike-1</td><td class=num>196471</td><td class=num>0.7936</td><td class=num>1.2</td><td class=num>-0.4064</td><td class=num>0.028</td><td class=num>0.998</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:34:59</td><td>xrp-strike-1</td><td class=num>196469</td><td class=num>0.7938</td><td class=num>1.1</td><td class=num>-0.30620000000000014</td><td class=num>0.024</td><td class=num>0.997</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:34:57</td><td>xrp-strike-1</td><td class=num>196467</td><td class=num>0.7938</td><td class=num>1.0</td><td class=num>-0.20620000000000005</td><td class=num>0.027</td><td class=num>0.998</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:34:55</td><td>xrp-strike-0</td><td class=num>196465</td><td class=num>0.7936</td><td class=num>0.9</td><td class=num>-0.10640000000000005</td><td class=num>0.073</td><td class=num>0.992</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:34:53</td><td>xrp-strike-0</td><td class=num>196462</td><td class=num>0.7936</td><td class=num>0.8</td><td class=num>-0.006400000000000072</td><td class=num>0.46</td><td class=num>0.58</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:34:50</td><td>xrp-strike-0</td><td class=num>196459</td><td class=num>0.7936</td><td class=num>0.7</td><td class=num>0.09360000000000002</td><td class=num>0.97</td><td class=num>0.08</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#4ade80'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:34:47</td><td>xrp-strike-0</td><td class=num>196456</td><td class=num>0.7935</td><td class=num>0.6</td><td class=num>0.1935</td><td class=num>0.999</td><td class=num>0.029</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:34:44</td><td>xrp-strike-0</td><td class=num>196454</td><td class=num>0.7935</td><td class=num>0.5</td><td class=num>0.2935</td><td class=num>0.999</td><td class=num>0.024</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:34:42</td><td>xrp-strike-0</td><td class=num>196451</td><td class=num>0.7935</td><td class=num>0.4</td><td class=num>0.39349999999999996</td><td class=num>0.998</td><td class=num>0.025</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:34:39</td><td>xrp-strike-0</td><td class=num>196448</td><td class=num>0.7935</td><td class=num>0.3</td><td class=num>0.4935</td><td class=num>0.998</td><td class=num>0.026</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>23:34:36</td><td>xrp-strike-1</td><td class=num>282848</td><td class=num>0.7936</td><td class=num>1.2</td><td class=num>-0.4064</td><td class=num>0.02</td><td class=num>0.998</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr></tbody>
+    </table></div>
+  </details>
+
+  <details class="sub" id="wouldbet-strike"><summary>Would-have-bet events (0 in scope)</summary>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Time</th><th>Market</th><th>Side</th><th class=num>Δ</th><th class=num>Spot</th><th class=num>Target</th><th class=num>Fav ask</th></tr></thead>
+      <tbody><tr><td colspan=7 style='color:#555'>(no would-bet events in scope=xrp)</td></tr></tbody>
+    </table></div>
+  </details>
+</details>
+
+<details class="bot-card" id="bot-sports" >
+  <summary>Polymarket US Sports ML 93% <span class="status ">PID 19580</span></summary>
+  
+<div style="font-size:11px;color:#6a7684;margin-top:4px;">
+  Band: <b style="color:#4ade80">0.93-0.97</b>  ·  Stake: <b>$25.00</b>
+  
+</div>
+  <div class="tiles">
+    <div><div class="meta">Windows watched</div><div class="big">0</div></div>
+    <div><div class="meta">Bets taken</div><div class="big">0</div></div>
+    <div><div class="meta">% taken</div><div class="big">—</div></div>
+    <div><div class="meta">W-L</div><div class="big">0-0</div></div>
+    <div><div class="meta">Win rate</div><div class="big">—</div></div>
+    <div><div class="meta">PnL $</div><div class="big ">+0.00</div></div>
+    <div><div class="meta">ROI</div><div class="big ">—</div></div>
+  </div>
+
+  <h3>Last 10 bets (scope: XRP)</h3>
+  <div class=table-wrap><table>
+    <thead><tr><th>Time</th><th>Team</th><th>Side</th><th class=num>Lead</th><th class=num>Clock</th><th class=num>Entry</th><th class=num>Shares</th><th>Exit</th><th>Won</th><th class=num>PnL $</th></tr></thead>
+    <tbody><tr><td colspan=10 style='color:#555'>(no bets yet for scope=xrp)</td></tr></tbody>
+  </table></div>
+
+  <details class="sub" id="scope-sports"><summary>By-scope breakdown (0 entries)</summary>
+    <table><thead><tr><th>Scope</th><th class=num>Bets</th><th class=num>W-L</th><th class=num>WR</th><th class=num>PnL $</th><th class=num>ROI</th></tr></thead>
+    <tbody><tr><td colspan=6>(no data)</td></tr></tbody></table>
+  </details>
+
+  <details class="sub" id="obs-sports"><summary>Recent observations (0 ticks, scope XRP)</summary>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Time</th><th>Market</th><th class=num>Elapsed</th><th class=num>Spot</th><th class=num>Target</th><th class=num>Δ</th><th class=num>UP</th><th class=num>DN</th><th>Gates</th><th>State</th></tr></thead>
+      <tbody><tr><td colspan=10 style='color:#555'>(no observations in scope=xrp)</td></tr></tbody>
+    </table></div>
+  </details>
+
+  <details class="sub" id="wouldbet-sports"><summary>Would-have-bet events (0 in scope)</summary>
     <div class="table-wrap"><table>
       <thead><tr><th>Time</th><th>Market</th><th>Side</th><th class=num>Δ</th><th class=num>Spot</th><th class=num>Target</th><th class=num>Fav ask</th></tr></thead>
       <tbody><tr><td colspan=7 style='color:#555'>(no would-bet events in scope=xrp)</td></tr></tbody>
@@ -150,6 +293,163 @@ details.sub[open] summary::before { content: "▼ "; }
 <script data-goatcounter="https://clairmont425.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 
+
+<h2>Sports betting strategies (paper)</h2>
+<p class=meta>These are the Polymarket-sports paper lanes, refreshed every 15 min by the Polymarket-Scanner-Refresh Windows task. CLV = Closing Line Value (mean percentage points vs closing book). Positive CLV = real edge against the sharp line.</p>
+<div class=table-wrap><table><thead><tr><th>Strategy</th><th class=num>Bets</th><th class=num>Open</th><th class=num>W-L</th><th class=num>WR</th><th class=num>Push</th><th class=num>Mean CLV</th><th class=num>% CLV>0</th><th class=num>PnL $</th><th class=num>ROI</th><th>Verdict</th></tr></thead><tbody><tr><td>Player props</td><td class=num>373</td><td class=num>12</td><td class=num>138-203</td><td class=num>40.5%</td><td class=num>20</td><td class='num pos'>+17.38</td><td class=num>92%</td><td class='num pos'>+6996.03</td><td class='num pos'>+20.5%</td><td><span style='color:#4ade80'>strong edge</span></td></tr>
+<tr><td>ML Team record</td><td class=num>197</td><td class=num>36</td><td class=num>81-80</td><td class=num>50.3%</td><td class=num>0</td><td class='num neg'>-0.13</td><td class=num>53%</td><td class='num pos'>+2214.08</td><td class='num pos'>+13.8%</td><td><span style='color:#88a'>noise</span></td></tr>
+<tr><td>ML Main (sharp)</td><td class=num>69</td><td class=num>10</td><td class=num>28-31</td><td class=num>47.5%</td><td class=num>0</td><td class='num pos'>+2.20</td><td class=num>65%</td><td class='num pos'>+955.12</td><td class='num pos'>+16.2%</td><td><span style='color:#4ade80'>real edge</span></td></tr>
+<tr><td>ML Strength</td><td class=num>190</td><td class=num>34</td><td class=num>60-96</td><td class=num>38.5%</td><td class=num>0</td><td class='num pos'>+0.42</td><td class=num>55%</td><td class='num pos'>+1382.36</td><td class='num pos'>+8.9%</td><td><span style='color:#c9c9ff'>marginal</span></td></tr>
+<tr><td>ML Wide</td><td class=num>162</td><td class=num>26</td><td class=num>66-70</td><td class=num>48.5%</td><td class=num>0</td><td class='num pos'>+0.10</td><td class=num>52%</td><td class='num pos'>+762.24</td><td class='num pos'>+5.6%</td><td><span style='color:#88a'>noise</span></td></tr>
+<tr><td>Spreads DK line</td><td class=num>80</td><td class=num>3</td><td class=num>33-44</td><td class=num>42.9%</td><td class=num>0</td><td class='num pos'>+1.95</td><td class=num>72%</td><td class='num neg'>-1095.80</td><td class='num neg'>-14.2%</td><td><span style='color:#4ade80'>real edge</span></td></tr></tbody></table></div>
+
+<h2>Parallel tune variants (band × delta grid, forward-walking)</h2>
+<p class=meta>Each row is a shadow strategy — the main bot checks its gates at every tick and records a virtual bet if they would pass. Ledgers are in <code>predict-market-bot/data/variant_&lt;name&gt;_ledger.csv</code>. Settlement via same gamma endpoint as real bets. Sort columns by clicking headers.</p>
+
+<div style="margin:12px 0;display:flex;gap:16px;flex-wrap:wrap;align-items:center;font-size:12px;">
+  <label>Market <select id="varFilterMkt" onchange="applyVarFilters()" style="background:#11141a;color:#e8ecef;border:1px solid #333;padding:4px 8px;">
+    <option value="">(all)</option>
+    <option value="xrp-15m">xrp-15m</option>
+<option value="xrp-5m">xrp-5m</option>
+  </select></label>
+
+  <span style="color:#6a7684;">Band range:</span>
+  <label>lo ≥ <input type="number" step="0.001" min="0" max="1"
+    id="varFilterBandLo" placeholder="0.860"
+    oninput="applyVarFilters()" style="background:#11141a;color:#e8ecef;border:1px solid #333;padding:4px 8px;width:70px;font-family:inherit;"></label>
+  <label>hi ≤ <input type="number" step="0.001" min="0" max="1"
+    id="varFilterBandHi" placeholder="0.985"
+    oninput="applyVarFilters()" style="background:#11141a;color:#e8ecef;border:1px solid #333;padding:4px 8px;width:70px;font-family:inherit;"></label>
+
+  <label>Δmin ≥ <input type="number" step="any"
+    id="varFilterDelta" placeholder="0.0027"
+    oninput="applyVarFilters()" style="background:#11141a;color:#e8ecef;border:1px solid #333;padding:4px 8px;width:70px;font-family:inherit;"></label>
+
+  <label><input type="checkbox" id="varFilterHasBets" onchange="applyVarFilters()" checked> only variants with bets</label>
+  <button type="button" onclick="resetVarFilters()" style="background:#1a2030;color:#c9c9ff;border:1px solid #333;padding:4px 10px;cursor:pointer;font-size:11px;">clear</button>
+  <span id="varRowCount" style="color:#6a7684;"></span>
+</div>
+<script>
+function _fnum(id) {
+  var v = document.getElementById(id).value;
+  return v === "" ? null : parseFloat(v);
+}
+function applyVarFilters() {
+  var m = document.getElementById('varFilterMkt').value;
+  var bandLoMin = _fnum('varFilterBandLo');  // row band_lo must be >= this
+  var bandHiMax = _fnum('varFilterBandHi');  // row band_hi must be <= this
+  var deltaMin = _fnum('varFilterDelta');    // row delta must be >= this
+  var hasBets = document.getElementById('varFilterHasBets').checked;
+  var rows = document.querySelectorAll('#variantsTable tbody tr');
+  var shown = 0;
+  rows.forEach(function(row) {
+    var ok = true;
+    if (m && row.dataset.mkt !== m) ok = false;
+    var rowLo = parseFloat(row.dataset.bandLo);
+    var rowHi = parseFloat(row.dataset.bandHi);
+    var rowD  = parseFloat(row.dataset.delta);
+    if (bandLoMin !== null && !isNaN(rowLo) && rowLo < bandLoMin) ok = false;
+    if (bandHiMax !== null && !isNaN(rowHi) && rowHi > bandHiMax) ok = false;
+    if (deltaMin  !== null && !isNaN(rowD)  && rowD  < deltaMin)  ok = false;
+    if (ok && hasBets) {
+      var betsTd = row.cells[4];
+      if (betsTd && parseInt(betsTd.textContent) === 0) ok = false;
+    }
+    row.style.display = ok ? '' : 'none';
+    if (ok) shown++;
+  });
+  document.getElementById('varRowCount').textContent = shown + ' of ' + rows.length + ' variants shown';
+}
+function resetVarFilters() {
+  document.getElementById('varFilterMkt').value = '';
+  document.getElementById('varFilterBandLo').value = '';
+  document.getElementById('varFilterBandHi').value = '';
+  document.getElementById('varFilterDelta').value = '';
+  document.getElementById('varFilterHasBets').checked = true;
+  applyVarFilters();
+}
+window.addEventListener('DOMContentLoaded', applyVarFilters);
+</script>
+<div class=table-wrap><table id="variantsTable"><thead><tr><th>Variant</th><th>Market</th><th class=num>Band</th><th class=num>Δmin</th><th class=num>Bets</th><th class=num>Open</th><th class=num>W-L</th><th class=num>WR</th><th class=num>Req WR</th><th class=num>Edge</th><th class=num>PnL $</th><th class=num>ROI</th></tr></thead><tbody><tr data-band-lo="0.8600" data-band-hi="0.9000" data-delta="0.0027" data-mkt="xrp-15m"><td>xrp15m_B860900_D050</td><td>xrp-15m</td><td class=num>0.860-0.900</td><td class=num>0.0027</td><td class=num>1</td><td class=num>0</td><td class=num>1-0</td><td class=num>100.0%</td><td class=num>88.0%</td><td class='num pos'>+12.0%</td><td class='num pos'>+3.74</td><td class='num pos'>+14.9%</td></tr>
+<tr data-band-lo="0.9000" data-band-hi="0.9300" data-delta="0.0027" data-mkt="xrp-5m"><td>xrp5m_B900930_D050</td><td>xrp-5m</td><td class=num>0.900-0.930</td><td class=num>0.0027</td><td class=num>1</td><td class=num>0</td><td class=num>1-0</td><td class=num>100.0%</td><td class=num>91.5%</td><td class='num pos'>+8.5%</td><td class='num pos'>+1.88</td><td class='num pos'>+7.5%</td></tr>
+<tr data-band-lo="0.9100" data-band-hi="0.9300" data-delta="0.0027" data-mkt="xrp-5m"><td>xrp5m_B910930_D050</td><td>xrp-5m</td><td class=num>0.910-0.930</td><td class=num>0.0027</td><td class=num>1</td><td class=num>0</td><td class=num>1-0</td><td class=num>100.0%</td><td class=num>92.0%</td><td class='num pos'>+8.0%</td><td class='num pos'>+1.88</td><td class='num pos'>+7.5%</td></tr>
+<tr data-band-lo="0.9250" data-band-hi="0.9350" data-delta="0.0027" data-mkt="xrp-5m"><td>xrp5m_B925935_D050</td><td>xrp-5m</td><td class=num>0.925-0.935</td><td class=num>0.0027</td><td class=num>1</td><td class=num>0</td><td class=num>1-0</td><td class=num>100.0%</td><td class=num>93.0%</td><td class='num pos'>+7.0%</td><td class='num pos'>+1.88</td><td class='num pos'>+7.5%</td></tr>
+<tr data-band-lo="0.9300" data-band-hi="0.9500" data-delta="0.0027" data-mkt="xrp-5m"><td>xrp5m_B930950_D050</td><td>xrp-5m</td><td class=num>0.930-0.950</td><td class=num>0.0027</td><td class=num>1</td><td class=num>0</td><td class=num>1-0</td><td class=num>100.0%</td><td class=num>94.0%</td><td class='num pos'>+6.0%</td><td class='num pos'>+1.88</td><td class='num pos'>+7.5%</td></tr>
+<tr data-band-lo="0.9300" data-band-hi="0.9700" data-delta="0.0027" data-mkt="xrp-5m"><td>xrp5m_B930970_D050</td><td>xrp-5m</td><td class=num>0.930-0.970</td><td class=num>0.0027</td><td class=num>2</td><td class=num>0</td><td class=num>2-0</td><td class=num>100.0%</td><td class=num>95.0%</td><td class='num pos'>+5.0%</td><td class='num pos'>+2.68</td><td class='num pos'>+5.4%</td></tr>
+<tr data-band-lo="0.9300" data-band-hi="0.9700" data-delta="0.0027" data-mkt="xrp-15m"><td>xrp15m_B930970_D050</td><td>xrp-15m</td><td class=num>0.930-0.970</td><td class=num>0.0027</td><td class=num>1</td><td class=num>0</td><td class=num>1-0</td><td class=num>100.0%</td><td class=num>95.0%</td><td class='num pos'>+5.0%</td><td class='num pos'>+1.04</td><td class='num pos'>+4.2%</td></tr>
+<tr data-band-lo="0.9400" data-band-hi="0.9600" data-delta="0.0027" data-mkt="xrp-15m"><td>xrp15m_B940960_D050</td><td>xrp-15m</td><td class=num>0.940-0.960</td><td class=num>0.0027</td><td class=num>1</td><td class=num>0</td><td class=num>1-0</td><td class=num>100.0%</td><td class=num>95.0%</td><td class='num pos'>+5.0%</td><td class='num pos'>+1.04</td><td class='num pos'>+4.2%</td></tr>
+<tr data-band-lo="0.9500" data-band-hi="0.9700" data-delta="0.0027" data-mkt="xrp-15m"><td>xrp15m_B950970_D050</td><td>xrp-15m</td><td class=num>0.950-0.970</td><td class=num>0.0027</td><td class=num>1</td><td class=num>0</td><td class=num>1-0</td><td class=num>100.0%</td><td class=num>96.0%</td><td class='num pos'>+4.0%</td><td class='num pos'>+1.04</td><td class='num pos'>+4.2%</td></tr>
+<tr data-band-lo="0.9500" data-band-hi="0.9700" data-delta="0.0027" data-mkt="xrp-5m"><td>xrp5m_B950970_D050</td><td>xrp-5m</td><td class=num>0.950-0.970</td><td class=num>0.0027</td><td class=num>1</td><td class=num>0</td><td class=num>1-0</td><td class=num>100.0%</td><td class=num>96.0%</td><td class='num pos'>+4.0%</td><td class='num pos'>+0.80</td><td class='num pos'>+3.2%</td></tr>
+<tr data-band-lo="0.9500" data-band-hi="0.9850" data-delta="0.0027" data-mkt="xrp-5m"><td>xrp5m_B950985_D050</td><td>xrp-5m</td><td class=num>0.950-0.985</td><td class=num>0.0027</td><td class=num>2</td><td class=num>0</td><td class=num>2-0</td><td class=num>100.0%</td><td class=num>96.8%</td><td class='num pos'>+3.2%</td><td class='num pos'>+1.31</td><td class='num pos'>+2.6%</td></tr>
+<tr data-band-lo="0.9500" data-band-hi="0.9850" data-delta="0.0027" data-mkt="xrp-15m"><td>xrp15m_B950985_D050</td><td>xrp-15m</td><td class=num>0.950-0.985</td><td class=num>0.0027</td><td class=num>5</td><td class=num>0</td><td class=num>5-0</td><td class=num>100.0%</td><td class=num>96.8%</td><td class='num pos'>+3.2%</td><td class='num pos'>+3.03</td><td class='num pos'>+2.4%</td></tr>
+<tr data-band-lo="0.8600" data-band-hi="0.9000" data-delta="0.0027" data-mkt="xrp-5m"><td>xrp5m_B860900_D050</td><td>xrp-5m</td><td class=num>0.860-0.900</td><td class=num>0.0027</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>88.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.8600" data-band-hi="0.9000" data-delta="0.0054" data-mkt="xrp-5m"><td>xrp5m_B860900_D100</td><td>xrp-5m</td><td class=num>0.860-0.900</td><td class=num>0.0054</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>88.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.8600" data-band-hi="0.9000" data-delta="0.0108" data-mkt="xrp-5m"><td>xrp5m_B860900_D200</td><td>xrp-5m</td><td class=num>0.860-0.900</td><td class=num>0.0108</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>88.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.8600" data-band-hi="0.9000" data-delta="0.0162" data-mkt="xrp-5m"><td>xrp5m_B860900_D300</td><td>xrp-5m</td><td class=num>0.860-0.900</td><td class=num>0.0162</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>88.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.8800" data-band-hi="0.9200" data-delta="0.0027" data-mkt="xrp-5m"><td>xrp5m_B880920_D050</td><td>xrp-5m</td><td class=num>0.880-0.920</td><td class=num>0.0027</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>90.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.8800" data-band-hi="0.9200" data-delta="0.0054" data-mkt="xrp-5m"><td>xrp5m_B880920_D100</td><td>xrp-5m</td><td class=num>0.880-0.920</td><td class=num>0.0054</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>90.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.8800" data-band-hi="0.9200" data-delta="0.0108" data-mkt="xrp-5m"><td>xrp5m_B880920_D200</td><td>xrp-5m</td><td class=num>0.880-0.920</td><td class=num>0.0108</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>90.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.8800" data-band-hi="0.9200" data-delta="0.0162" data-mkt="xrp-5m"><td>xrp5m_B880920_D300</td><td>xrp-5m</td><td class=num>0.880-0.920</td><td class=num>0.0162</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>90.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9000" data-band-hi="0.9300" data-delta="0.0054" data-mkt="xrp-5m"><td>xrp5m_B900930_D100</td><td>xrp-5m</td><td class=num>0.900-0.930</td><td class=num>0.0054</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>91.5%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9000" data-band-hi="0.9300" data-delta="0.0108" data-mkt="xrp-5m"><td>xrp5m_B900930_D200</td><td>xrp-5m</td><td class=num>0.900-0.930</td><td class=num>0.0108</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>91.5%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9000" data-band-hi="0.9300" data-delta="0.0162" data-mkt="xrp-5m"><td>xrp5m_B900930_D300</td><td>xrp-5m</td><td class=num>0.900-0.930</td><td class=num>0.0162</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>91.5%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9100" data-band-hi="0.9300" data-delta="0.0054" data-mkt="xrp-5m"><td>xrp5m_B910930_D100</td><td>xrp-5m</td><td class=num>0.910-0.930</td><td class=num>0.0054</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>92.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9100" data-band-hi="0.9300" data-delta="0.0108" data-mkt="xrp-5m"><td>xrp5m_B910930_D200</td><td>xrp-5m</td><td class=num>0.910-0.930</td><td class=num>0.0108</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>92.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9100" data-band-hi="0.9300" data-delta="0.0162" data-mkt="xrp-5m"><td>xrp5m_B910930_D300</td><td>xrp-5m</td><td class=num>0.910-0.930</td><td class=num>0.0162</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>92.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9250" data-band-hi="0.9350" data-delta="0.0054" data-mkt="xrp-5m"><td>xrp5m_B925935_D100</td><td>xrp-5m</td><td class=num>0.925-0.935</td><td class=num>0.0054</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>93.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9250" data-band-hi="0.9350" data-delta="0.0108" data-mkt="xrp-5m"><td>xrp5m_B925935_D200</td><td>xrp-5m</td><td class=num>0.925-0.935</td><td class=num>0.0108</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>93.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9250" data-band-hi="0.9350" data-delta="0.0162" data-mkt="xrp-5m"><td>xrp5m_B925935_D300</td><td>xrp-5m</td><td class=num>0.925-0.935</td><td class=num>0.0162</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>93.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9300" data-band-hi="0.9500" data-delta="0.0054" data-mkt="xrp-5m"><td>xrp5m_B930950_D100</td><td>xrp-5m</td><td class=num>0.930-0.950</td><td class=num>0.0054</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>94.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9300" data-band-hi="0.9500" data-delta="0.0108" data-mkt="xrp-5m"><td>xrp5m_B930950_D200</td><td>xrp-5m</td><td class=num>0.930-0.950</td><td class=num>0.0108</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>94.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9300" data-band-hi="0.9500" data-delta="0.0162" data-mkt="xrp-5m"><td>xrp5m_B930950_D300</td><td>xrp-5m</td><td class=num>0.930-0.950</td><td class=num>0.0162</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>94.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9300" data-band-hi="0.9700" data-delta="0.0054" data-mkt="xrp-5m"><td>xrp5m_B930970_D100</td><td>xrp-5m</td><td class=num>0.930-0.970</td><td class=num>0.0054</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>95.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9300" data-band-hi="0.9700" data-delta="0.0108" data-mkt="xrp-5m"><td>xrp5m_B930970_D200</td><td>xrp-5m</td><td class=num>0.930-0.970</td><td class=num>0.0108</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>95.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9300" data-band-hi="0.9700" data-delta="0.0162" data-mkt="xrp-5m"><td>xrp5m_B930970_D300</td><td>xrp-5m</td><td class=num>0.930-0.970</td><td class=num>0.0162</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>95.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9400" data-band-hi="0.9600" data-delta="0.0027" data-mkt="xrp-5m"><td>xrp5m_B940960_D050</td><td>xrp-5m</td><td class=num>0.940-0.960</td><td class=num>0.0027</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>95.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9400" data-band-hi="0.9600" data-delta="0.0054" data-mkt="xrp-5m"><td>xrp5m_B940960_D100</td><td>xrp-5m</td><td class=num>0.940-0.960</td><td class=num>0.0054</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>95.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9400" data-band-hi="0.9600" data-delta="0.0108" data-mkt="xrp-5m"><td>xrp5m_B940960_D200</td><td>xrp-5m</td><td class=num>0.940-0.960</td><td class=num>0.0108</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>95.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9400" data-band-hi="0.9600" data-delta="0.0162" data-mkt="xrp-5m"><td>xrp5m_B940960_D300</td><td>xrp-5m</td><td class=num>0.940-0.960</td><td class=num>0.0162</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>95.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9500" data-band-hi="0.9700" data-delta="0.0054" data-mkt="xrp-5m"><td>xrp5m_B950970_D100</td><td>xrp-5m</td><td class=num>0.950-0.970</td><td class=num>0.0054</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>96.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9500" data-band-hi="0.9700" data-delta="0.0108" data-mkt="xrp-5m"><td>xrp5m_B950970_D200</td><td>xrp-5m</td><td class=num>0.950-0.970</td><td class=num>0.0108</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>96.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9500" data-band-hi="0.9700" data-delta="0.0162" data-mkt="xrp-5m"><td>xrp5m_B950970_D300</td><td>xrp-5m</td><td class=num>0.950-0.970</td><td class=num>0.0162</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>96.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9500" data-band-hi="0.9850" data-delta="0.0054" data-mkt="xrp-5m"><td>xrp5m_B950985_D100</td><td>xrp-5m</td><td class=num>0.950-0.985</td><td class=num>0.0054</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>96.8%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9500" data-band-hi="0.9850" data-delta="0.0108" data-mkt="xrp-5m"><td>xrp5m_B950985_D200</td><td>xrp-5m</td><td class=num>0.950-0.985</td><td class=num>0.0108</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>96.8%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9500" data-band-hi="0.9850" data-delta="0.0162" data-mkt="xrp-5m"><td>xrp5m_B950985_D300</td><td>xrp-5m</td><td class=num>0.950-0.985</td><td class=num>0.0162</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>96.8%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.8600" data-band-hi="0.9000" data-delta="0.0054" data-mkt="xrp-15m"><td>xrp15m_B860900_D100</td><td>xrp-15m</td><td class=num>0.860-0.900</td><td class=num>0.0054</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>88.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.8600" data-band-hi="0.9000" data-delta="0.0108" data-mkt="xrp-15m"><td>xrp15m_B860900_D200</td><td>xrp-15m</td><td class=num>0.860-0.900</td><td class=num>0.0108</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>88.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.8600" data-band-hi="0.9000" data-delta="0.0162" data-mkt="xrp-15m"><td>xrp15m_B860900_D300</td><td>xrp-15m</td><td class=num>0.860-0.900</td><td class=num>0.0162</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>88.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.8800" data-band-hi="0.9200" data-delta="0.0027" data-mkt="xrp-15m"><td>xrp15m_B880920_D050</td><td>xrp-15m</td><td class=num>0.880-0.920</td><td class=num>0.0027</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>90.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.8800" data-band-hi="0.9200" data-delta="0.0054" data-mkt="xrp-15m"><td>xrp15m_B880920_D100</td><td>xrp-15m</td><td class=num>0.880-0.920</td><td class=num>0.0054</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>90.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.8800" data-band-hi="0.9200" data-delta="0.0108" data-mkt="xrp-15m"><td>xrp15m_B880920_D200</td><td>xrp-15m</td><td class=num>0.880-0.920</td><td class=num>0.0108</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>90.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.8800" data-band-hi="0.9200" data-delta="0.0162" data-mkt="xrp-15m"><td>xrp15m_B880920_D300</td><td>xrp-15m</td><td class=num>0.880-0.920</td><td class=num>0.0162</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>90.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9000" data-band-hi="0.9300" data-delta="0.0027" data-mkt="xrp-15m"><td>xrp15m_B900930_D050</td><td>xrp-15m</td><td class=num>0.900-0.930</td><td class=num>0.0027</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>91.5%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9000" data-band-hi="0.9300" data-delta="0.0054" data-mkt="xrp-15m"><td>xrp15m_B900930_D100</td><td>xrp-15m</td><td class=num>0.900-0.930</td><td class=num>0.0054</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>91.5%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9000" data-band-hi="0.9300" data-delta="0.0108" data-mkt="xrp-15m"><td>xrp15m_B900930_D200</td><td>xrp-15m</td><td class=num>0.900-0.930</td><td class=num>0.0108</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>91.5%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9000" data-band-hi="0.9300" data-delta="0.0162" data-mkt="xrp-15m"><td>xrp15m_B900930_D300</td><td>xrp-15m</td><td class=num>0.900-0.930</td><td class=num>0.0162</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>91.5%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9100" data-band-hi="0.9300" data-delta="0.0027" data-mkt="xrp-15m"><td>xrp15m_B910930_D050</td><td>xrp-15m</td><td class=num>0.910-0.930</td><td class=num>0.0027</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>92.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9100" data-band-hi="0.9300" data-delta="0.0054" data-mkt="xrp-15m"><td>xrp15m_B910930_D100</td><td>xrp-15m</td><td class=num>0.910-0.930</td><td class=num>0.0054</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>92.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9100" data-band-hi="0.9300" data-delta="0.0108" data-mkt="xrp-15m"><td>xrp15m_B910930_D200</td><td>xrp-15m</td><td class=num>0.910-0.930</td><td class=num>0.0108</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>92.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9100" data-band-hi="0.9300" data-delta="0.0162" data-mkt="xrp-15m"><td>xrp15m_B910930_D300</td><td>xrp-15m</td><td class=num>0.910-0.930</td><td class=num>0.0162</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>92.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9250" data-band-hi="0.9350" data-delta="0.0027" data-mkt="xrp-15m"><td>xrp15m_B925935_D050</td><td>xrp-15m</td><td class=num>0.925-0.935</td><td class=num>0.0027</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>93.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9250" data-band-hi="0.9350" data-delta="0.0054" data-mkt="xrp-15m"><td>xrp15m_B925935_D100</td><td>xrp-15m</td><td class=num>0.925-0.935</td><td class=num>0.0054</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>93.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9250" data-band-hi="0.9350" data-delta="0.0108" data-mkt="xrp-15m"><td>xrp15m_B925935_D200</td><td>xrp-15m</td><td class=num>0.925-0.935</td><td class=num>0.0108</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>93.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9250" data-band-hi="0.9350" data-delta="0.0162" data-mkt="xrp-15m"><td>xrp15m_B925935_D300</td><td>xrp-15m</td><td class=num>0.925-0.935</td><td class=num>0.0162</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>93.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9300" data-band-hi="0.9500" data-delta="0.0027" data-mkt="xrp-15m"><td>xrp15m_B930950_D050</td><td>xrp-15m</td><td class=num>0.930-0.950</td><td class=num>0.0027</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>94.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9300" data-band-hi="0.9500" data-delta="0.0054" data-mkt="xrp-15m"><td>xrp15m_B930950_D100</td><td>xrp-15m</td><td class=num>0.930-0.950</td><td class=num>0.0054</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>94.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9300" data-band-hi="0.9500" data-delta="0.0108" data-mkt="xrp-15m"><td>xrp15m_B930950_D200</td><td>xrp-15m</td><td class=num>0.930-0.950</td><td class=num>0.0108</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>94.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9300" data-band-hi="0.9500" data-delta="0.0162" data-mkt="xrp-15m"><td>xrp15m_B930950_D300</td><td>xrp-15m</td><td class=num>0.930-0.950</td><td class=num>0.0162</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>94.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9300" data-band-hi="0.9700" data-delta="0.0054" data-mkt="xrp-15m"><td>xrp15m_B930970_D100</td><td>xrp-15m</td><td class=num>0.930-0.970</td><td class=num>0.0054</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>95.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9300" data-band-hi="0.9700" data-delta="0.0108" data-mkt="xrp-15m"><td>xrp15m_B930970_D200</td><td>xrp-15m</td><td class=num>0.930-0.970</td><td class=num>0.0108</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>95.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9300" data-band-hi="0.9700" data-delta="0.0162" data-mkt="xrp-15m"><td>xrp15m_B930970_D300</td><td>xrp-15m</td><td class=num>0.930-0.970</td><td class=num>0.0162</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>95.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9400" data-band-hi="0.9600" data-delta="0.0054" data-mkt="xrp-15m"><td>xrp15m_B940960_D100</td><td>xrp-15m</td><td class=num>0.940-0.960</td><td class=num>0.0054</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>95.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9400" data-band-hi="0.9600" data-delta="0.0108" data-mkt="xrp-15m"><td>xrp15m_B940960_D200</td><td>xrp-15m</td><td class=num>0.940-0.960</td><td class=num>0.0108</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>95.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9400" data-band-hi="0.9600" data-delta="0.0162" data-mkt="xrp-15m"><td>xrp15m_B940960_D300</td><td>xrp-15m</td><td class=num>0.940-0.960</td><td class=num>0.0162</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>95.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9500" data-band-hi="0.9700" data-delta="0.0054" data-mkt="xrp-15m"><td>xrp15m_B950970_D100</td><td>xrp-15m</td><td class=num>0.950-0.970</td><td class=num>0.0054</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>96.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9500" data-band-hi="0.9700" data-delta="0.0108" data-mkt="xrp-15m"><td>xrp15m_B950970_D200</td><td>xrp-15m</td><td class=num>0.950-0.970</td><td class=num>0.0108</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>96.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9500" data-band-hi="0.9700" data-delta="0.0162" data-mkt="xrp-15m"><td>xrp15m_B950970_D300</td><td>xrp-15m</td><td class=num>0.950-0.970</td><td class=num>0.0162</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>96.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9500" data-band-hi="0.9850" data-delta="0.0054" data-mkt="xrp-15m"><td>xrp15m_B950985_D100</td><td>xrp-15m</td><td class=num>0.950-0.985</td><td class=num>0.0054</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>96.8%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9500" data-band-hi="0.9850" data-delta="0.0108" data-mkt="xrp-15m"><td>xrp15m_B950985_D200</td><td>xrp-15m</td><td class=num>0.950-0.985</td><td class=num>0.0108</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>96.8%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
+<tr data-band-lo="0.9500" data-band-hi="0.9850" data-delta="0.0162" data-mkt="xrp-15m"><td>xrp15m_B950985_D300</td><td>xrp-15m</td><td class=num>0.950-0.985</td><td class=num>0.0162</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>96.8%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr></tbody></table></div>
 
 
 </body></html>
