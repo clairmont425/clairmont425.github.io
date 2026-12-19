@@ -1,0 +1,182 @@
+<!doctype html><html><head><meta charset="utf-8">
+<title>Tail-Harvest Multi-Bot Dashboard</title>
+<meta http-equiv="refresh" content="120">
+<style>
+body { font-family: ui-monospace, Menlo, Consolas, monospace; background: #0b0d10; color: #e8ecef;
+       margin: 0; padding: 20px; font-size: 13px; }
+h1 { color: #ffb000; font-size: 18px; margin: 0 0 4px; }
+h2 { color: #88a; font-size: 13px; margin: 20px 0 6px; border-bottom: 1px solid #333; padding-bottom: 4px; }
+h3 { color: #c9c9ff; font-size: 13px; margin: 14px 0 4px; }
+.meta { color: #6a7684; margin-bottom: 20px; font-size: 11px; }
+table { border-collapse: collapse; font-size: 12px; }
+th, td { padding: 4px 8px; border-bottom: 1px solid #222; white-space: nowrap; }
+th { color: #6a7684; font-weight: normal; font-size: 10px; text-transform: uppercase; text-align: left; }
+th.num, td.num { text-align: right; font-variant-numeric: tabular-nums; }
+td.pos, span.pos { color: #4ade80; } td.neg, span.neg { color: #f87171; }
+.table-wrap { overflow-x: auto; max-width: 100%; }
+pre { background: #11141a; padding: 12px; border: 1px solid #222; border-radius: 4px; overflow-x: auto; max-height: 300px; overflow-y: auto; font-size: 11px; }
+.status { display: inline-block; padding: 2px 8px; border-radius: 3px; background: #1a3a1a; color: #4ade80; font-size: 10px; margin-left: 8px; }
+.status.dead { background: #3a1a1a; color: #f87171; }
+.summary { background: #11141a; padding: 12px; border: 1px solid #222; border-radius: 4px; }
+.big { font-size: 22px; font-weight: bold; }
+.bot-card { background: #11141a; border: 1px solid #222; border-radius: 6px; padding: 14px 16px; margin-bottom: 14px; }
+.bot-card summary { cursor: pointer; list-style: none; outline: none; user-select: none; color: #ffb000; font-size: 14px; }
+.bot-card summary::-webkit-details-marker { display: none; }
+.bot-card summary::before { content: "▶ "; color: #6a7684; font-size: 11px; }
+.bot-card[open] summary::before { content: "▼ "; }
+.tiles { display: flex; gap: 28px; flex-wrap: wrap; align-items: baseline; margin: 10px 0; }
+.tiles > div { }
+.scope-nav { margin-bottom: 14px; }
+.scope-nav a { display: inline-block; padding: 4px 10px; margin: 0 4px 4px 0; border: 1px solid #333;
+               border-radius: 3px; color: #c9c9ff; text-decoration: none; font-size: 11px; text-transform: uppercase; }
+.scope-nav a:hover { background: #1a2030; }
+.scope-nav a.active { background: #ffb000; color: #000; border-color: #ffb000; }
+.venue-nav { margin-bottom: 10px; }
+.venue-nav a { padding: 6px 14px; font-size: 12px; }
+.venue-nav a.active { background: #4ade80; color: #000; border-color: #4ade80; }
+.venue-banner { background: #1a3a1a; border: 1px solid #4ade80; color: #4ade80; padding: 8px 12px; border-radius: 4px; margin-bottom: 12px; font-size: 11px; }
+.venue-banner.live { background: #3a2a1a; border-color: #ffb000; color: #ffb000; }
+details.sub { margin-top: 10px; }
+details.sub summary { color: #88a; font-size: 11px; cursor: pointer; padding: 4px 0; border-bottom: 1px dotted #222; }
+details.sub summary::-webkit-details-marker { display: none; }
+details.sub summary::before { content: "▶ "; color: #6a7684; }
+details.sub[open] summary::before { content: "▼ "; }
+</style>
+<script>
+// Persist <details> open/closed state across the 5s meta-refresh.
+// Each <details> needs an id or data-key; we auto-assign one if missing.
+(function() {
+  function keyFor(el, i) {
+    return el.id || el.dataset.key || ('det_' + i);
+  }
+  window.addEventListener('DOMContentLoaded', function() {
+    document.querySelectorAll('details').forEach(function(el, i) {
+      var k = keyFor(el, i);
+      var saved = localStorage.getItem('det:' + k);
+      if (saved === 'open') el.open = true;
+      else if (saved === 'closed') el.open = false;
+      el.addEventListener('toggle', function() {
+        localStorage.setItem('det:' + k, el.open ? 'open' : 'closed');
+      });
+    });
+  });
+})();
+</script>
+</head>
+<body>
+<div style="background:#1a2030;padding:8px 14px;border-radius:4px;margin-bottom:12px;color:#ffb000;font-size:12px;">STATIC SNAPSHOT (venue: LIVE, scope: ETH) &middot; generated 2026-12-19 18:39:48 UTC &middot; auto-refresh every 2 minutes</div>
+<h1>Tail-Harvest Multi-Bot Dashboard</h1>
+<div class="meta">Refreshes every 5s · 2026-12-19T18:39:48+00:00 · Venue: <b>LIVE</b> · Scope filter: <b>ETH</b></div>
+
+<div class="scope-nav venue-nav"><span style="color:#6a7684;font-size:10px;margin-right:8px;">VENUE:</span><a class="" href="tail_harvest_dash_eth.html">PAPER .com</a><a class="active" href="tail_harvest_dash_live_eth.html">LIVE .us</a></div>
+<div class="venue-banner live">
+<b>LIVE .us</b> — real orders on polymarket.us. Ledger: <code>btc_updown_93_us_ledger.csv</code>. Variant and sports sections hidden (they're .com-paper only).
+</div>
+
+<div class="scope-nav"><a class="" href="tail_harvest_dash_live.html">ALL</a><a class="" href="tail_harvest_dash_live_btc.html">BTC</a><a class="active" href="tail_harvest_dash_live_eth.html">ETH</a><a class="" href="tail_harvest_dash_live_xrp.html">XRP</a><a class="" href="tail_harvest_dash_live_hype.html">HYPE</a><a class="" href="tail_harvest_dash_live_bnb.html">BNB</a><a class="" href="tail_harvest_dash_live_doge.html">DOGE</a><a class="" href="tail_harvest_dash_live_sol.html">SOL</a><a class="" href="tail_harvest_dash_live_nba.html">NBA</a><a class="" href="tail_harvest_dash_live_nfl.html">NFL</a></div>
+
+<div class="summary" style="border:1px solid #4ade80;">
+  <div style="color:#4ade80;font-size:11px;text-transform:uppercase;margin-bottom:6px;">
+    ⭐ Under active config (BTC-5m 0.93-0.97 Δ$10, ETH-5m 0.88-0.92 Δ$1.80, etc.) — scope: ETH
+  </div>
+  <div class="tiles">
+    <div><div class="meta">Bets</div><div class="big">0</div></div>
+    <div><div class="meta">Open</div><div class="big">0</div></div>
+    <div><div class="meta">W-L</div><div class="big">0-0</div></div>
+    <div><div class="meta">Win rate</div><div class="big">—</div></div>
+    <div><div class="meta">PnL $</div><div class="big ">+0.00</div></div>
+    <div><div class="meta">ROI</div><div class="big ">—</div></div>
+  </div>
+  <table style="margin-top:10px;font-size:11px;">
+    <thead><tr><th>Market</th><th class=num>Band</th><th class=num>Δmin</th><th class=num>Bets</th><th class=num>Open</th><th class=num>W-L</th><th class=num>WR</th><th class=num>PnL</th><th class=num>ROI</th></tr></thead>
+    <tbody><tr><td colspan=9 style='color:#555'>(no active-config bets yet in this scope)</td></tr></tbody>
+  </table>
+  <div style="margin-top:8px;color:#6a7684;font-size:10px;">
+    Pulled from variant ledgers matching each market's currently-active band+delta. Replays the full observation history, not just bets the bot has actually placed.
+  </div>
+</div>
+
+
+<h2>Bots</h2>
+
+<details class="bot-card" id="bot-updown_us" open>
+  <summary>BTC/ETH/XRP/HYPE/BNB/DOGE/SOL — Up/Down 93%  —  LIVE on polymarket.us <span class="status ">PID 39340</span></summary>
+  
+<div style="font-size:11px;color:#6a7684;margin-top:4px;">
+  Band: <b style="color:#4ade80">0.93-0.94</b>  ·  Stake: <b>$25.00</b>
+    ·  Δ: BTC=$18 · ETH=$3.6 · HYPE=$0.54 · SOL=$0.45 · BNB=$3.6 · XRP=$0.0054 · DOGE=$0.00036
+</div>
+  <div class="tiles">
+    <div><div class="meta">Windows watched</div><div class="big">121</div></div>
+    <div><div class="meta">Bets taken</div><div class="big">0</div></div>
+    <div><div class="meta">% taken</div><div class="big">0.0%</div></div>
+    <div><div class="meta">W-L</div><div class="big">0-0</div></div>
+    <div><div class="meta">Win rate</div><div class="big">—</div></div>
+    <div><div class="meta">PnL $</div><div class="big ">+0.00</div></div>
+    <div><div class="meta">ROI</div><div class="big ">—</div></div>
+  </div>
+
+  <h3>Last 10 bets (scope: ETH)</h3>
+  <div class=table-wrap><table>
+    <thead><tr><th>Time</th><th>Coin</th><th>Market</th><th>Side</th><th class=num>Target/Strike</th><th class=num>Δ</th><th class=num>Entry</th><th class=num>Shares</th><th>Exit</th><th>Won</th><th class=num>PnL $</th></tr></thead>
+    <tbody><tr><td colspan=10 style='color:#555'>(no bets yet for scope=eth)</td></tr></tbody>
+  </table></div>
+
+  <details class="sub" id="scope-updown_us"><summary>By-scope breakdown (0 entries)</summary>
+    <table><thead><tr><th>Scope</th><th class=num>Bets</th><th class=num>W-L</th><th class=num>WR</th><th class=num>PnL $</th><th class=num>ROI</th></tr></thead>
+    <tbody><tr><td colspan=6>(no data)</td></tr></tbody></table>
+  </details>
+
+  <details class="sub" id="obs-updown_us"><summary>Recent observations (220 ticks, scope ETH)</summary>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Time</th><th>Market</th><th class=num>Elapsed</th><th class=num>Spot</th><th class=num>Target</th><th class=num>Δ</th><th class=num>UP</th><th class=num>DN</th><th>Gates</th><th>State</th></tr></thead>
+      <tbody><tr class=''><td>18:35:17</td><td>eth-15m</td><td class=num>317</td><td class=num>1539.77</td><td class=num>1537.98</td><td class=num>1.79</td><td class=num></td><td class=num></td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
+<tr class=''><td>18:35:17</td><td>eth-5m</td><td class=num>15</td><td class=num>1539.77</td><td class=num>1539.77</td><td class=num>0.0</td><td class=num>0.52</td><td class=num>0.49</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>18:30:28</td><td>eth-15m</td><td class=num>28</td><td class=num>1537.98</td><td class=num>1537.98</td><td class=num>0.0</td><td class=num></td><td class=num></td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
+<tr class=''><td>18:30:28</td><td>eth-5m</td><td class=num>27</td><td class=num>1537.98</td><td class=num>1537.98</td><td class=num>0.0</td><td class=num></td><td class=num></td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
+<tr class=''><td>18:28:29</td><td>eth-5m</td><td class=num>208</td><td class=num>1538.97</td><td class=num>1538.97</td><td class=num>0.0</td><td class=num>0.62</td><td class=num>0.4</td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>18:24:33</td><td>eth-5m</td><td class=num>272</td><td class=num>1537.95</td><td class=num>1537.16</td><td class=num>0.79</td><td class=num>0.68</td><td class=num>0.35</td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>18:20:06</td><td>eth-5m</td><td class=num>5</td><td class=num>1537.16</td><td class=num>1537.16</td><td class=num>0.0</td><td class=num></td><td class=num></td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
+<tr class=''><td>18:16:07</td><td>eth-5m</td><td class=num>66</td><td class=num>1535.43</td><td class=num>1535.43</td><td class=num>0.0</td><td class=num></td><td class=num></td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
+<tr class=''><td>18:11:55</td><td>eth-5m</td><td class=num>114</td><td class=num>1561.14</td><td class=num>1561.14</td><td class=num>0.0</td><td class=num></td><td class=num></td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
+<tr class=''><td>18:07:05</td><td>eth-5m</td><td class=num>124</td><td class=num>1561.14</td><td class=num>1561.14</td><td class=num>0.0</td><td class=num></td><td class=num></td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
+<tr class=''><td>18:06:14</td><td>eth-5m</td><td class=num>72</td><td class=num>1561.14</td><td class=num>1561.14</td><td class=num>0.0</td><td class=num></td><td class=num></td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
+<tr class=''><td>18:01:21</td><td>eth-5m</td><td class=num>80</td><td class=num>1561.14</td><td class=num>1561.14</td><td class=num>0.0</td><td class=num></td><td class=num></td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
+<tr class=''><td>17:57:38</td><td>eth-5m</td><td class=num>157</td><td class=num>1561.14</td><td class=num>1561.14</td><td class=num>0.0</td><td class=num></td><td class=num></td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
+<tr class=''><td>17:53:54</td><td>eth-5m</td><td class=num>233</td><td class=num>1561.14</td><td class=num>1561.14</td><td class=num>0.0</td><td class=num>0.74</td><td class=num>0.27</td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>17:49:34</td><td>eth-5m</td><td class=num>273</td><td class=num>1561.14</td><td class=num>1561.14</td><td class=num>0.0</td><td class=num>0.01</td><td class=num>0.0</td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
+<tr class=''><td>17:45:50</td><td>eth-5m</td><td class=num>49</td><td class=num>1561.14</td><td class=num>1561.14</td><td class=num>0.0</td><td class=num></td><td class=num></td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
+<tr class=''><td>17:42:00</td><td>eth-5m</td><td class=num>120</td><td class=num>1561.14</td><td class=num>1561.14</td><td class=num>0.0</td><td class=num>0.46</td><td class=num>0.57</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>17:38:19</td><td>eth-5m</td><td class=num>198</td><td class=num>1561.14</td><td class=num>1561.14</td><td class=num>0.0</td><td class=num></td><td class=num></td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
+<tr class=''><td>17:34:32</td><td>eth-5m</td><td class=num>271</td><td class=num>1561.14</td><td class=num>1540.7271444966266</td><td class=num>20.412856</td><td class=num>0.01</td><td class=num>0.0</td><td><span style='color:#4ade80'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
+<tr class=''><td>17:30:47</td><td>eth-5m</td><td class=num>46</td><td class=num>1540.7271444966266</td><td class=num>1540.7271444966266</td><td class=num>0.0</td><td class=num></td><td class=num></td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
+<tr class=''><td>17:27:03</td><td>eth-5m</td><td class=num>123</td><td class=num>1543.3407480159483</td><td class=num>1543.3407480159483</td><td class=num>0.0</td><td class=num></td><td class=num></td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
+<tr class=''><td>17:23:17</td><td>eth-5m</td><td class=num>196</td><td class=num>1554.285656766484</td><td class=num>1554.285656766484</td><td class=num>0.0</td><td class=num>0.81</td><td class=num>0.25</td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>17:19:30</td><td>eth-5m</td><td class=num>269</td><td class=num>1558.597370405515</td><td class=num>1557.3416004986725</td><td class=num>1.25577</td><td class=num>0.01</td><td class=num>0.0</td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
+<tr class=''><td>17:15:38</td><td>eth-5m</td><td class=num>38</td><td class=num>1557.3416004986725</td><td class=num>1557.3416004986725</td><td class=num>0.0</td><td class=num></td><td class=num></td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
+<tr class=''><td>17:11:53</td><td>eth-5m</td><td class=num>112</td><td class=num>1557.6052922732702</td><td class=num>1557.6052922732702</td><td class=num>0.0</td><td class=num>0.02</td><td class=num>0.99</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>17:08:07</td><td>eth-5m</td><td class=num>186</td><td class=num>1561.529268009146</td><td class=num>1561.529268009146</td><td class=num>0.0</td><td class=num>0.01</td><td class=num>0.0</td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
+<tr class=''><td>16:56:09</td><td>eth-5m</td><td class=num>68</td><td class=num>1561.14</td><td class=num>1561.14</td><td class=num>0.0</td><td class=num></td><td class=num></td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
+<tr class=''><td>16:52:26</td><td>eth-5m</td><td class=num>146</td><td class=num>1561.14</td><td class=num>1561.14</td><td class=num>0.0</td><td class=num>0.37</td><td class=num>0.66</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>16:48:43</td><td>eth-5m</td><td class=num>222</td><td class=num>1561.14</td><td class=num>1561.14</td><td class=num>0.0</td><td class=num>0.06</td><td class=num>0.95</td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>16:44:52</td><td>eth-5m</td><td class=num>292</td><td class=num>1561.14</td><td class=num>1561.14</td><td class=num>0.0</td><td class=num>0.0</td><td class=num>0.01</td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr></tbody>
+    </table></div>
+  </details>
+
+  <details class="sub" id="wouldbet-updown_us"><summary>Would-have-bet events (1 in scope)</summary>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Time</th><th>Market</th><th>Side</th><th class=num>Δ</th><th class=num>Spot</th><th class=num>Target</th><th class=num>Fav ask</th></tr></thead>
+      <tbody><tr><td>11:02:44</td><td>eth-5m</td><td>UP</td><td class=num>2.37</td><td class=num>1570.06</td><td class=num>1567.69</td><td class=num>0.9</td></tr></tbody>
+    </table></div>
+  </details>
+</details>
+
+
+<!-- GoatCounter visitor tracker (same account as polymarket_hub). View stats at
+     https://clairmont425.goatcounter.com/ . No cookies, no PII. -->
+<script data-goatcounter="https://clairmont425.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+
+
+
+</body></html>
