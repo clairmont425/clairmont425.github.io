@@ -31,6 +31,11 @@ pre { background: #11141a; padding: 12px; border: 1px solid #222; border-radius:
                border-radius: 3px; color: #c9c9ff; text-decoration: none; font-size: 11px; text-transform: uppercase; }
 .scope-nav a:hover { background: #1a2030; }
 .scope-nav a.active { background: #ffb000; color: #000; border-color: #ffb000; }
+.venue-nav { margin-bottom: 10px; }
+.venue-nav a { padding: 6px 14px; font-size: 12px; }
+.venue-nav a.active { background: #4ade80; color: #000; border-color: #4ade80; }
+.venue-banner { background: #1a3a1a; border: 1px solid #4ade80; color: #4ade80; padding: 8px 12px; border-radius: 4px; margin-bottom: 12px; font-size: 11px; }
+.venue-banner.live { background: #3a2a1a; border-color: #ffb000; color: #ffb000; }
 details.sub { margin-top: 10px; }
 details.sub summary { color: #88a; font-size: 11px; cursor: pointer; padding: 4px 0; border-bottom: 1px dotted #222; }
 details.sub summary::-webkit-details-marker { display: none; }
@@ -59,9 +64,14 @@ details.sub[open] summary::before { content: "▼ "; }
 </script>
 </head>
 <body>
-<div style="background:#1a2030;padding:8px 14px;border-radius:4px;margin-bottom:12px;color:#ffb000;font-size:12px;">STATIC SNAPSHOT (scope: ETH) &middot; generated 2026-12-19 11:31:39 UTC &middot; auto-refresh every 2 minutes</div>
+<div style="background:#1a2030;padding:8px 14px;border-radius:4px;margin-bottom:12px;color:#ffb000;font-size:12px;">STATIC SNAPSHOT (scope: ETH) &middot; generated 2026-12-19 11:46:39 UTC &middot; auto-refresh every 2 minutes</div>
 <h1>Tail-Harvest Multi-Bot Dashboard</h1>
-<div class="meta">Refreshes every 5s · 2026-12-19T11:31:30+00:00 · Scope filter: <b>ETH</b></div>
+<div class="meta">Refreshes every 5s · 2026-12-19T11:46:35+00:00 · Venue: <b>PAPER</b> · Scope filter: <b>ETH</b></div>
+
+<div class="scope-nav venue-nav"><span style="color:#6a7684;font-size:10px;margin-right:8px;">VENUE:</span><a class="active" href="tail_harvest_dash_eth.html">PAPER .com</a><a class="" href="/?scope=eth&venue=live">LIVE .us</a></div>
+<div class="venue-banner ">
+<b>PAPER .com</b> — simulated fills on polymarket.com. No real money at risk.
+</div>
 
 <div class="scope-nav"><a class="" href="tail_harvest_dash.html">ALL</a><a class="" href="tail_harvest_dash_btc.html">BTC</a><a class="active" href="tail_harvest_dash_eth.html">ETH</a><a class="" href="tail_harvest_dash_xrp.html">XRP</a><a class="" href="tail_harvest_dash_hype.html">HYPE</a><a class="" href="tail_harvest_dash_bnb.html">BNB</a><a class="" href="tail_harvest_dash_doge.html">DOGE</a><a class="" href="tail_harvest_dash_sol.html">SOL</a><a class="" href="tail_harvest_dash_nba.html">NBA</a><a class="" href="tail_harvest_dash_nfl.html">NFL</a></div>
 
@@ -97,9 +107,9 @@ details.sub[open] summary::before { content: "▼ "; }
     ·  Δ: BTC=$18 · ETH=$3.6 · HYPE=$0.54 · SOL=$0.45 · BNB=$3.6 · XRP=$0.0054 · DOGE=$0.00036
 </div>
   <div class="tiles">
-    <div><div class="meta">Windows watched</div><div class="big">78</div></div>
+    <div><div class="meta">Windows watched</div><div class="big">79</div></div>
     <div><div class="meta">Bets taken</div><div class="big">5</div></div>
-    <div><div class="meta">% taken</div><div class="big">6.4%</div></div>
+    <div><div class="meta">% taken</div><div class="big">6.3%</div></div>
     <div><div class="meta">W-L</div><div class="big">3-2</div></div>
     <div><div class="meta">Win rate</div><div class="big">60.0%</div></div>
     <div><div class="meta">PnL $</div><div class="big neg">-42.85</div></div>
@@ -120,7 +130,18 @@ details.sub[open] summary::before { content: "▼ "; }
   <details class="sub" id="obs-updown"><summary>Recent observations (375 ticks, scope ETH)</summary>
     <div class="table-wrap"><table>
       <thead><tr><th>Time</th><th>Market</th><th class=num>Elapsed</th><th class=num>Spot</th><th class=num>Target</th><th class=num>Δ</th><th class=num>UP</th><th class=num>DN</th><th>Gates</th><th>State</th></tr></thead>
-      <tbody><tr class=''><td>11:31:31</td><td>eth-1h</td><td class=num>1888</td><td class=num>1569.56</td><td class=num>1571.54</td><td class=num>-1.98</td><td class=num>0.64</td><td class=num>0.38</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+      <tbody><tr class=''><td>11:46:34</td><td>eth-15m</td><td class=num>91</td><td class=num>1566.55</td><td class=num>1566.55</td><td class=num>0.0</td><td class=num>0.59</td><td class=num>0.43</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>11:46:31</td><td>eth-5m</td><td class=num>86</td><td class=num>1566.48</td><td class=num>1566.48</td><td class=num>0.0</td><td class=num>0.76</td><td class=num>0.3</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>11:42:40</td><td>eth-1h</td><td class=num>2556</td><td class=num>1566.73</td><td class=num>1571.54</td><td class=num>-4.81</td><td class=num>0.24</td><td class=num>0.77</td><td><span style='color:#4ade80'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>11:42:36</td><td>eth-15m</td><td class=num>753</td><td class=num>1566.76</td><td class=num>1569.87</td><td class=num>-3.11</td><td class=num>0.01</td><td class=num>0.999</td><td><span style='color:#4ade80'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>11:42:33</td><td>eth-5m</td><td class=num>148</td><td class=num>1566.73</td><td class=num>1566.73</td><td class=num>0.0</td><td class=num>0.06</td><td class=num>0.95</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>11:39:02</td><td>eth-1h</td><td class=num>2339</td><td class=num>1567.44</td><td class=num>1571.54</td><td class=num>-4.1</td><td class=num>0.38</td><td class=num>0.61</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>11:38:59</td><td>eth-15m</td><td class=num>535</td><td class=num>1567.38</td><td class=num>1569.87</td><td class=num>-2.49</td><td class=num>0.15</td><td class=num>0.86</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>11:38:55</td><td>eth-5m</td><td class=num>231</td><td class=num>1567.38</td><td class=num>1567.38</td><td class=num>0.0</td><td class=num>0.01</td><td class=num>0.99</td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>11:34:56</td><td>eth-1h</td><td class=num>2093</td><td class=num>1567.8</td><td class=num>1571.54</td><td class=num>-3.74</td><td class=num>0.52</td><td class=num>0.5</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>11:34:53</td><td>eth-15m</td><td class=num>290</td><td class=num>1568.29</td><td class=num>1569.87</td><td class=num>-1.58</td><td class=num>0.38</td><td class=num>0.63</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>11:34:50</td><td>eth-5m</td><td class=num>288</td><td class=num>1568.29</td><td class=num>1569.27</td><td class=num>-0.98</td><td class=num>0.001</td><td class=num></td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
+<tr class=''><td>11:31:31</td><td>eth-1h</td><td class=num>1888</td><td class=num>1569.56</td><td class=num>1571.54</td><td class=num>-1.98</td><td class=num>0.64</td><td class=num>0.38</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
 <tr class=''><td>11:31:28</td><td>eth-15m</td><td class=num>84</td><td class=num>1569.87</td><td class=num>1569.87</td><td class=num>0.0</td><td class=num>0.56</td><td class=num>0.45</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
 <tr class=''><td>11:31:24</td><td>eth-5m</td><td class=num>81</td><td class=num>1569.27</td><td class=num>1569.27</td><td class=num>0.0</td><td class=num>0.7</td><td class=num>0.33</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
 <tr class=''><td>11:28:27</td><td>eth-1h</td><td class=num>1705</td><td class=num>1568.35</td><td class=num>1571.54</td><td class=num>-3.19</td><td class=num>0.6</td><td class=num>0.42</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
@@ -138,18 +159,7 @@ details.sub[open] summary::before { content: "▼ "; }
 <tr class=''><td>11:16:05</td><td>eth-1h</td><td class=num>962</td><td class=num>1567.45</td><td class=num>1571.54</td><td class=num>-4.09</td><td class=num>0.43</td><td class=num>0.58</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
 <tr class=''><td>11:16:02</td><td>eth-15m</td><td class=num>59</td><td class=num>1567.53</td><td class=num>1567.53</td><td class=num>0.0</td><td class=num>0.63</td><td class=num>0.37</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
 <tr class=''><td>11:15:59</td><td>eth-5m</td><td class=num>56</td><td class=num>1566.72</td><td class=num>1566.72</td><td class=num>0.0</td><td class=num>0.74</td><td class=num>0.27</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
-<tr class=''><td>11:13:15</td><td>eth-1h</td><td class=num>793</td><td class=num>1565.66</td><td class=num>1571.54</td><td class=num>-5.88</td><td class=num>0.28</td><td class=num>0.73</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
-<tr class=''><td>11:13:13</td><td>eth-15m</td><td class=num>790</td><td class=num>1565.66</td><td class=num>1571.05</td><td class=num>-5.39</td><td class=num>0.01</td><td class=num></td><td><span style='color:#4ade80'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
-<tr class=''><td>11:13:10</td><td>eth-5m</td><td class=num>188</td><td class=num>1565.66</td><td class=num>1567.3</td><td class=num>-1.64</td><td class=num>0.04</td><td class=num>0.97</td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
-<tr class=''><td>11:10:31</td><td>eth-1h</td><td class=num>628</td><td class=num>1567.07</td><td class=num>1571.54</td><td class=num>-4.47</td><td class=num>0.44</td><td class=num>0.58</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
-<tr class=''><td>11:10:28</td><td>eth-15m</td><td class=num>626</td><td class=num>1567.07</td><td class=num>1571.05</td><td class=num>-3.98</td><td class=num>0.27</td><td class=num>0.74</td><td><span style='color:#4ade80'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
-<tr class=''><td>11:10:26</td><td>eth-5m</td><td class=num>22</td><td class=num>1567.3</td><td class=num>1567.3</td><td class=num>0.0</td><td class=num>0.46</td><td class=num>0.55</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
-<tr class=''><td>11:07:50</td><td>eth-1h</td><td class=num>467</td><td class=num>1565.04</td><td class=num>1571.54</td><td class=num>-6.5</td><td class=num>0.33</td><td class=num>0.69</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
-<tr class=''><td>11:07:47</td><td>eth-15m</td><td class=num>465</td><td class=num>1565.55</td><td class=num>1571.05</td><td class=num>-5.5</td><td class=num>0.14</td><td class=num>0.87</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
-<tr class=''><td>11:07:45</td><td>eth-5m</td><td class=num>161</td><td class=num>1565.55</td><td class=num>1565.55</td><td class=num>0.0</td><td class=num>0.004</td><td class=num>0.996</td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
-<tr class=''><td>11:04:46</td><td>eth-1h</td><td class=num>284</td><td class=num>1568.88</td><td class=num>1571.54</td><td class=num>-2.66</td><td class=num>0.56</td><td class=num>0.45</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
-<tr class=''><td>11:04:44</td><td>eth-15m</td><td class=num>281</td><td class=num>1568.88</td><td class=num>1571.05</td><td class=num>-2.17</td><td class=num>0.6</td><td class=num>0.4</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
-<tr class=''><td>11:04:41</td><td>eth-5m</td><td class=num>279</td><td class=num>1568.88</td><td class=num>1571.54</td><td class=num>-2.66</td><td class=num></td><td class=num>0.001</td><td><span style='color:#4ade80'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr></tbody>
+<tr class=''><td>11:13:15</td><td>eth-1h</td><td class=num>793</td><td class=num>1565.66</td><td class=num>1571.54</td><td class=num>-5.88</td><td class=num>0.28</td><td class=num>0.73</td><td><span style='color:#f87171'>T</span> <span style='color:#4ade80'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr></tbody>
     </table></div>
   </details>
 
@@ -252,6 +262,7 @@ details.sub[open] summary::before { content: "▼ "; }
      https://clairmont425.goatcounter.com/ . No cookies, no PII. -->
 <script data-goatcounter="https://clairmont425.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
+
 
 <h2>Sports betting strategies (paper)</h2>
 <p class=meta>These are the Polymarket-sports paper lanes, refreshed every 15 min by the Polymarket-Scanner-Refresh Windows task. CLV = Closing Line Value (mean percentage points vs closing book). Positive CLV = real edge against the sharp line.</p>
@@ -439,5 +450,6 @@ window.addEventListener('DOMContentLoaded', applyVarFilters);
 <tr data-band="0.950-0.970" data-delta="10.8" data-mkt="eth-15m"><td>eth15m_B950970_D300</td><td>eth-15m</td><td class=num>0.950-0.970</td><td class=num>10.8</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>96.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
 <tr data-band="0.950-0.985" data-delta="10.8" data-mkt="eth-15m"><td>eth15m_B950985_D300</td><td>eth-15m</td><td class=num>0.950-0.985</td><td class=num>10.8</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>96.8%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr>
 <tr data-band="0.925-0.935" data-delta="10.8" data-mkt="eth-1h"><td>eth1h_B925935_D300</td><td>eth-1h</td><td class=num>0.925-0.935</td><td class=num>10.8</td><td class=num>0</td><td class=num>0</td><td class=num>0-0</td><td class=num>—</td><td class=num>93.0%</td><td class='num '>—</td><td class='num '>+0.00</td><td class='num '>—</td></tr></tbody></table></div>
+
 
 </body></html>
