@@ -64,9 +64,9 @@ details.sub[open] summary::before { content: "▼ "; }
 </script>
 </head>
 <body>
-<div style="background:#1a2030;padding:8px 14px;border-radius:4px;margin-bottom:12px;color:#ffb000;font-size:12px;">STATIC SNAPSHOT (venue: PAPER, scope: NFL) &middot; generated 2026-12-19 21:46:53 UTC &middot; auto-refresh every 2 minutes</div>
+<div style="background:#1a2030;padding:8px 14px;border-radius:4px;margin-bottom:12px;color:#ffb000;font-size:12px;">STATIC SNAPSHOT (venue: PAPER, scope: NFL) &middot; generated 2026-12-19 21:49:45 UTC &middot; auto-refresh every 2 minutes</div>
 <h1>Tail-Harvest Multi-Bot Dashboard</h1>
-<div class="meta">Refreshes every 5s · 2026-12-19T21:46:49+00:00 · Venue: <b>PAPER</b> · Scope filter: <b>NFL</b></div>
+<div class="meta">Refreshes every 5s · 2026-12-19T21:49:43+00:00 · Venue: <b>PAPER</b> · Scope filter: <b>NFL</b></div>
 
 <div class="scope-nav venue-nav"><span style="color:#6a7684;font-size:10px;margin-right:8px;">VENUE:</span><a class="active" href="tail_harvest_dash_nfl.html">PAPER .com</a><a class="" href="tail_harvest_dash_live_nfl.html">LIVE .us</a></div>
 <div class="venue-banner ">
@@ -252,30 +252,45 @@ details.sub[open] summary::before { content: "▼ "; }
     <option value="">(all)</option>
     
   </select></label>
-  <label>Band <select id="varFilterBand" onchange="applyVarFilters()" style="background:#11141a;color:#e8ecef;border:1px solid #333;padding:4px 8px;">
-    <option value="">(all)</option>
-    
-  </select></label>
-  <label>Δmin <select id="varFilterDelta" onchange="applyVarFilters()" style="background:#11141a;color:#e8ecef;border:1px solid #333;padding:4px 8px;">
-    <option value="">(all)</option>
-    
-  </select></label>
+
+  <span style="color:#6a7684;">Band range:</span>
+  <label>lo ≥ <input type="number" step="0.001" min="0" max="1"
+    id="varFilterBandLo" placeholder="0.000"
+    oninput="applyVarFilters()" style="background:#11141a;color:#e8ecef;border:1px solid #333;padding:4px 8px;width:70px;font-family:inherit;"></label>
+  <label>hi ≤ <input type="number" step="0.001" min="0" max="1"
+    id="varFilterBandHi" placeholder="1.000"
+    oninput="applyVarFilters()" style="background:#11141a;color:#e8ecef;border:1px solid #333;padding:4px 8px;width:70px;font-family:inherit;"></label>
+
+  <label>Δmin ≥ <input type="number" step="any"
+    id="varFilterDelta" placeholder="0"
+    oninput="applyVarFilters()" style="background:#11141a;color:#e8ecef;border:1px solid #333;padding:4px 8px;width:70px;font-family:inherit;"></label>
+
   <label><input type="checkbox" id="varFilterHasBets" onchange="applyVarFilters()" checked> only variants with bets</label>
+  <button type="button" onclick="resetVarFilters()" style="background:#1a2030;color:#c9c9ff;border:1px solid #333;padding:4px 10px;cursor:pointer;font-size:11px;">clear</button>
   <span id="varRowCount" style="color:#6a7684;"></span>
 </div>
 <script>
+function _fnum(id) {
+  var v = document.getElementById(id).value;
+  return v === "" ? null : parseFloat(v);
+}
 function applyVarFilters() {
   var m = document.getElementById('varFilterMkt').value;
-  var b = document.getElementById('varFilterBand').value;
-  var d = document.getElementById('varFilterDelta').value;
+  var bandLoMin = _fnum('varFilterBandLo');  // row band_lo must be >= this
+  var bandHiMax = _fnum('varFilterBandHi');  // row band_hi must be <= this
+  var deltaMin = _fnum('varFilterDelta');    // row delta must be >= this
   var hasBets = document.getElementById('varFilterHasBets').checked;
   var rows = document.querySelectorAll('#variantsTable tbody tr');
   var shown = 0;
   rows.forEach(function(row) {
     var ok = true;
     if (m && row.dataset.mkt !== m) ok = false;
-    if (b && row.dataset.band !== b) ok = false;
-    if (d && row.dataset.delta !== d) ok = false;
+    var rowLo = parseFloat(row.dataset.bandLo);
+    var rowHi = parseFloat(row.dataset.bandHi);
+    var rowD  = parseFloat(row.dataset.delta);
+    if (bandLoMin !== null && !isNaN(rowLo) && rowLo < bandLoMin) ok = false;
+    if (bandHiMax !== null && !isNaN(rowHi) && rowHi > bandHiMax) ok = false;
+    if (deltaMin  !== null && !isNaN(rowD)  && rowD  < deltaMin)  ok = false;
     if (ok && hasBets) {
       var betsTd = row.cells[4];
       if (betsTd && parseInt(betsTd.textContent) === 0) ok = false;
@@ -284,6 +299,14 @@ function applyVarFilters() {
     if (ok) shown++;
   });
   document.getElementById('varRowCount').textContent = shown + ' of ' + rows.length + ' variants shown';
+}
+function resetVarFilters() {
+  document.getElementById('varFilterMkt').value = '';
+  document.getElementById('varFilterBandLo').value = '';
+  document.getElementById('varFilterBandHi').value = '';
+  document.getElementById('varFilterDelta').value = '';
+  document.getElementById('varFilterHasBets').checked = true;
+  applyVarFilters();
 }
 window.addEventListener('DOMContentLoaded', applyVarFilters);
 </script>
