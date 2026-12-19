@@ -59,14 +59,35 @@ details.sub[open] summary::before { content: "▼ "; }
 </script>
 </head>
 <body>
-<div style="background:#1a2030;padding:8px 14px;border-radius:4px;margin-bottom:12px;color:#ffb000;font-size:12px;">STATIC SNAPSHOT (scope: NFL) &middot; generated 2026-12-19 05:46:44 UTC &middot; auto-refresh every 2 minutes</div>
+<div style="background:#1a2030;padding:8px 14px;border-radius:4px;margin-bottom:12px;color:#ffb000;font-size:12px;">STATIC SNAPSHOT (scope: NFL) &middot; generated 2026-12-19 05:48:30 UTC &middot; auto-refresh every 2 minutes</div>
 <h1>Tail-Harvest Multi-Bot Dashboard</h1>
-<div class="meta">Refreshes every 5s · 2026-12-19T05:46:43+00:00 · Scope filter: <b>NFL</b></div>
+<div class="meta">Refreshes every 5s · 2026-12-19T05:48:28+00:00 · Scope filter: <b>NFL</b></div>
 
 <div class="scope-nav"><a class="" href="tail_harvest_dash.html">ALL</a><a class="" href="tail_harvest_dash_btc.html">BTC</a><a class="" href="tail_harvest_dash_eth.html">ETH</a><a class="" href="tail_harvest_dash_xrp.html">XRP</a><a class="" href="tail_harvest_dash_hype.html">HYPE</a><a class="" href="tail_harvest_dash_bnb.html">BNB</a><a class="" href="tail_harvest_dash_doge.html">DOGE</a><a class="" href="tail_harvest_dash_sol.html">SOL</a><a class="" href="tail_harvest_dash_nba.html">NBA</a><a class="active" href="tail_harvest_dash_nfl.html">NFL</a></div>
 
-<div class="summary">
-  <div style="color:#ffb000;font-size:11px;text-transform:uppercase;margin-bottom:6px;">Combined (all bots, scope: NFL)</div>
+<div class="summary" style="border:1px solid #4ade80;">
+  <div style="color:#4ade80;font-size:11px;text-transform:uppercase;margin-bottom:6px;">
+    ⭐ Under active config (BTC-5m 0.93-0.97 Δ$10, ETH-5m 0.88-0.92 Δ$1.80, etc.) — scope: NFL
+  </div>
+  <div class="tiles">
+    <div><div class="meta">Bets</div><div class="big">0</div></div>
+    <div><div class="meta">Open</div><div class="big">0</div></div>
+    <div><div class="meta">W-L</div><div class="big">0-0</div></div>
+    <div><div class="meta">Win rate</div><div class="big">—</div></div>
+    <div><div class="meta">PnL $</div><div class="big ">+0.00</div></div>
+    <div><div class="meta">ROI</div><div class="big ">—</div></div>
+  </div>
+  <table style="margin-top:10px;font-size:11px;">
+    <thead><tr><th>Market</th><th class=num>Band</th><th class=num>Δmin</th><th class=num>Bets</th><th class=num>Open</th><th class=num>W-L</th><th class=num>WR</th><th class=num>PnL</th><th class=num>ROI</th></tr></thead>
+    <tbody><tr><td colspan=9 style='color:#555'>(no active-config bets yet in this scope)</td></tr></tbody>
+  </table>
+  <div style="margin-top:8px;color:#6a7684;font-size:10px;">
+    Pulled from variant ledgers matching each market's currently-active band+delta. Replays the full observation history, not just bets the bot has actually placed.
+  </div>
+</div>
+
+<div class="summary" style="margin-top:12px;">
+  <div style="color:#88a;font-size:11px;text-transform:uppercase;margin-bottom:6px;">Historical (all bets ever placed, under whatever config ran at the time) — scope: NFL</div>
   <div class="tiles">
     <div><div class="meta">Windows watched</div><div class="big">0</div></div>
     <div><div class="meta">Bets taken</div><div class="big">0</div></div>

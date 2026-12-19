@@ -59,14 +59,35 @@ details.sub[open] summary::before { content: "▼ "; }
 </script>
 </head>
 <body>
-<div style="background:#1a2030;padding:8px 14px;border-radius:4px;margin-bottom:12px;color:#ffb000;font-size:12px;">STATIC SNAPSHOT (scope: DOGE) &middot; generated 2026-12-19 05:46:39 UTC &middot; auto-refresh every 2 minutes</div>
+<div style="background:#1a2030;padding:8px 14px;border-radius:4px;margin-bottom:12px;color:#ffb000;font-size:12px;">STATIC SNAPSHOT (scope: DOGE) &middot; generated 2026-12-19 05:48:24 UTC &middot; auto-refresh every 2 minutes</div>
 <h1>Tail-Harvest Multi-Bot Dashboard</h1>
-<div class="meta">Refreshes every 5s · 2026-12-19T05:46:38+00:00 · Scope filter: <b>DOGE</b></div>
+<div class="meta">Refreshes every 5s · 2026-12-19T05:48:22+00:00 · Scope filter: <b>DOGE</b></div>
 
 <div class="scope-nav"><a class="" href="tail_harvest_dash.html">ALL</a><a class="" href="tail_harvest_dash_btc.html">BTC</a><a class="" href="tail_harvest_dash_eth.html">ETH</a><a class="" href="tail_harvest_dash_xrp.html">XRP</a><a class="" href="tail_harvest_dash_hype.html">HYPE</a><a class="" href="tail_harvest_dash_bnb.html">BNB</a><a class="active" href="tail_harvest_dash_doge.html">DOGE</a><a class="" href="tail_harvest_dash_sol.html">SOL</a><a class="" href="tail_harvest_dash_nba.html">NBA</a><a class="" href="tail_harvest_dash_nfl.html">NFL</a></div>
 
-<div class="summary">
-  <div style="color:#ffb000;font-size:11px;text-transform:uppercase;margin-bottom:6px;">Combined (all bots, scope: DOGE)</div>
+<div class="summary" style="border:1px solid #4ade80;">
+  <div style="color:#4ade80;font-size:11px;text-transform:uppercase;margin-bottom:6px;">
+    ⭐ Under active config (BTC-5m 0.93-0.97 Δ$10, ETH-5m 0.88-0.92 Δ$1.80, etc.) — scope: DOGE
+  </div>
+  <div class="tiles">
+    <div><div class="meta">Bets</div><div class="big">0</div></div>
+    <div><div class="meta">Open</div><div class="big">0</div></div>
+    <div><div class="meta">W-L</div><div class="big">0-0</div></div>
+    <div><div class="meta">Win rate</div><div class="big">—</div></div>
+    <div><div class="meta">PnL $</div><div class="big ">+0.00</div></div>
+    <div><div class="meta">ROI</div><div class="big ">—</div></div>
+  </div>
+  <table style="margin-top:10px;font-size:11px;">
+    <thead><tr><th>Market</th><th class=num>Band</th><th class=num>Δmin</th><th class=num>Bets</th><th class=num>Open</th><th class=num>W-L</th><th class=num>WR</th><th class=num>PnL</th><th class=num>ROI</th></tr></thead>
+    <tbody><tr><td colspan=9 style='color:#555'>(no active-config bets yet in this scope)</td></tr></tbody>
+  </table>
+  <div style="margin-top:8px;color:#6a7684;font-size:10px;">
+    Pulled from variant ledgers matching each market's currently-active band+delta. Replays the full observation history, not just bets the bot has actually placed.
+  </div>
+</div>
+
+<div class="summary" style="margin-top:12px;">
+  <div style="color:#88a;font-size:11px;text-transform:uppercase;margin-bottom:6px;">Historical (all bets ever placed, under whatever config ran at the time) — scope: DOGE</div>
   <div class="tiles">
     <div><div class="meta">Windows watched</div><div class="big">32</div></div>
     <div><div class="meta">Bets taken</div><div class="big">0</div></div>
@@ -111,7 +132,9 @@ details.sub[open] summary::before { content: "▼ "; }
   <details class="sub" id="obs-updown"><summary>Recent observations (250 ticks, scope DOGE)</summary>
     <div class="table-wrap"><table>
       <thead><tr><th>Time</th><th>Market</th><th class=num>Elapsed</th><th class=num>Spot</th><th class=num>Target</th><th class=num>Δ</th><th class=num>UP</th><th class=num>DN</th><th>Gates</th><th>State</th></tr></thead>
-      <tbody><tr class=''><td>05:46:37</td><td>doge-15m</td><td class=num>95</td><td class=num>0.04961</td><td class=num>0.04944</td><td class=num>0.00017</td><td class=num>0.89</td><td class=num>0.13</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+      <tbody><tr class=''><td>05:47:58</td><td>doge-15m</td><td class=num>175</td><td class=num>0.04954</td><td class=num>0.04944</td><td class=num>0.0001</td><td class=num>0.91</td><td class=num>0.1</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#4ade80'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>05:47:55</td><td>doge-5m</td><td class=num>172</td><td class=num>0.04954</td><td class=num>0.04935</td><td class=num>0.00019</td><td class=num></td><td class=num>0.01</td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
+<tr class=''><td>05:46:37</td><td>doge-15m</td><td class=num>95</td><td class=num>0.04961</td><td class=num>0.04944</td><td class=num>0.00017</td><td class=num>0.89</td><td class=num>0.13</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
 <tr class=''><td>05:46:35</td><td>doge-5m</td><td class=num>92</td><td class=num>0.04961</td><td class=num>0.04935</td><td class=num>0.00026</td><td class=num></td><td class=num>0.02</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
 <tr class=''><td>05:45:25</td><td>doge-15m</td><td class=num>22</td><td class=num>0.04944</td><td class=num>0.04944</td><td class=num>0.0</td><td class=num>0.85</td><td class=num>0.15</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
 <tr class=''><td>05:45:22</td><td>doge-5m</td><td class=num>18</td><td class=num>0.04935</td><td class=num>0.04935</td><td class=num>0.0</td><td class=num>0.97</td><td class=num>0.06</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
@@ -138,9 +161,7 @@ details.sub[open] summary::before { content: "▼ "; }
 <tr class=''><td>05:33:21</td><td>doge-15m</td><td class=num>199</td><td class=num>0.04949</td><td class=num>0.0494</td><td class=num>9e-05</td><td class=num>0.79</td><td class=num>0.26</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
 <tr class=''><td>05:33:19</td><td>doge-5m</td><td class=num>197</td><td class=num>0.04948</td><td class=num>0.04936</td><td class=num>0.00012</td><td class=num>0.998</td><td class=num>0.017</td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
 <tr class=''><td>05:32:28</td><td>doge-15m</td><td class=num>145</td><td class=num>0.04944</td><td class=num>0.0494</td><td class=num>4e-05</td><td class=num>0.78</td><td class=num>0.26</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
-<tr class=''><td>05:32:25</td><td>doge-5m</td><td class=num>143</td><td class=num>0.04944</td><td class=num>0.04936</td><td class=num>8e-05</td><td class=num>0.97</td><td class=num>0.05</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#4ade80'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
-<tr class=''><td>05:31:32</td><td>doge-15m</td><td class=num>90</td><td class=num>0.04941</td><td class=num>0.0494</td><td class=num>1e-05</td><td class=num>0.65</td><td class=num>0.39</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
-<tr class=''><td>05:31:30</td><td>doge-5m</td><td class=num>87</td><td class=num>0.04945</td><td class=num>0.04936</td><td class=num>9e-05</td><td class=num>0.81</td><td class=num>0.23</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr></tbody>
+<tr class=''><td>05:32:25</td><td>doge-5m</td><td class=num>143</td><td class=num>0.04944</td><td class=num>0.04936</td><td class=num>8e-05</td><td class=num>0.97</td><td class=num>0.05</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#4ade80'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr></tbody>
     </table></div>
   </details>
 
