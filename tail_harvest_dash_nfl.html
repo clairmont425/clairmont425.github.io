@@ -59,9 +59,9 @@ details.sub[open] summary::before { content: "▼ "; }
 </script>
 </head>
 <body>
-<div style="background:#1a2030;padding:8px 14px;border-radius:4px;margin-bottom:12px;color:#ffb000;font-size:12px;">STATIC SNAPSHOT (scope: NFL) &middot; generated 2026-12-19 05:06:23 UTC &middot; auto-refresh every 2 minutes</div>
+<div style="background:#1a2030;padding:8px 14px;border-radius:4px;margin-bottom:12px;color:#ffb000;font-size:12px;">STATIC SNAPSHOT (scope: NFL) &middot; generated 2026-12-19 05:14:22 UTC &middot; auto-refresh every 2 minutes</div>
 <h1>Tail-Harvest Multi-Bot Dashboard</h1>
-<div class="meta">Refreshes every 5s · 2026-12-19T05:06:22+00:00 · Scope filter: <b>NFL</b></div>
+<div class="meta">Refreshes every 5s · 2026-12-19T05:14:21+00:00 · Scope filter: <b>NFL</b></div>
 
 <div class="scope-nav"><a class="" href="tail_harvest_dash.html">ALL</a><a class="" href="tail_harvest_dash_btc.html">BTC</a><a class="" href="tail_harvest_dash_eth.html">ETH</a><a class="" href="tail_harvest_dash_xrp.html">XRP</a><a class="" href="tail_harvest_dash_hype.html">HYPE</a><a class="" href="tail_harvest_dash_bnb.html">BNB</a><a class="" href="tail_harvest_dash_doge.html">DOGE</a><a class="" href="tail_harvest_dash_sol.html">SOL</a><a class="" href="tail_harvest_dash_nba.html">NBA</a><a class="active" href="tail_harvest_dash_nfl.html">NFL</a></div>
 
@@ -81,7 +81,7 @@ details.sub[open] summary::before { content: "▼ "; }
 <h2>Bots</h2>
 
 <details class="bot-card" id="bot-updown" open>
-  <summary>BTC/ETH/XRP/HYPE/BNB/DOGE/SOL — Up/Down 93% <span class="status ">PID 28140</span></summary>
+  <summary>BTC/ETH/XRP/HYPE/BNB/DOGE/SOL — Up/Down 93% <span class="status ">PID 40164</span></summary>
   
 <div style="font-size:11px;color:#6a7684;margin-top:4px;">
   Band: <b style="color:#4ade80">0.93-0.94</b>  ·  Stake: <b>$25.00</b>
@@ -209,5 +209,9 @@ details.sub[open] summary::before { content: "▼ "; }
   </details>
 </details>
 
+
+<h2>Parallel tune variants (band × delta grid, forward-walking)</h2>
+<p class=meta>Each row is a shadow strategy — the main bot checks its gates at every tick and records a virtual bet if they would pass. Ledgers are in <code>predict-market-bot/data/variant_&lt;name&gt;_ledger.csv</code>. Settlement via same gamma endpoint as real bets. Sort columns by clicking headers.</p>
+<div class=table-wrap><table><thead><tr><th>Variant</th><th>Market</th><th class=num>Band</th><th class=num>Δmin</th><th class=num>Bets</th><th class=num>Open</th><th class=num>W-L</th><th class=num>WR</th><th class=num>Req WR</th><th class=num>Edge</th><th class=num>PnL $</th><th class=num>ROI</th></tr></thead><tbody><tr><td colspan=12 style='color:#555'>(no variant data in scope=nfl yet — variants fire as the main bot ticks)</td></tr></tbody></table></div>
 
 </body></html>
