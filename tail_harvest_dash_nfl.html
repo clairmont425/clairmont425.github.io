@@ -59,9 +59,9 @@ details.sub[open] summary::before { content: "▼ "; }
 </script>
 </head>
 <body>
-<div style="background:#1a2030;padding:8px 14px;border-radius:4px;margin-bottom:12px;color:#ffb000;font-size:12px;">STATIC SNAPSHOT (scope: NFL) &middot; generated 2026-12-19 05:21:39 UTC &middot; auto-refresh every 2 minutes</div>
+<div style="background:#1a2030;padding:8px 14px;border-radius:4px;margin-bottom:12px;color:#ffb000;font-size:12px;">STATIC SNAPSHOT (scope: NFL) &middot; generated 2026-12-19 05:26:45 UTC &middot; auto-refresh every 2 minutes</div>
 <h1>Tail-Harvest Multi-Bot Dashboard</h1>
-<div class="meta">Refreshes every 5s · 2026-12-19T05:21:38+00:00 · Scope filter: <b>NFL</b></div>
+<div class="meta">Refreshes every 5s · 2026-12-19T05:26:43+00:00 · Scope filter: <b>NFL</b></div>
 
 <div class="scope-nav"><a class="" href="tail_harvest_dash.html">ALL</a><a class="" href="tail_harvest_dash_btc.html">BTC</a><a class="" href="tail_harvest_dash_eth.html">ETH</a><a class="" href="tail_harvest_dash_xrp.html">XRP</a><a class="" href="tail_harvest_dash_hype.html">HYPE</a><a class="" href="tail_harvest_dash_bnb.html">BNB</a><a class="" href="tail_harvest_dash_doge.html">DOGE</a><a class="" href="tail_harvest_dash_sol.html">SOL</a><a class="" href="tail_harvest_dash_nba.html">NBA</a><a class="active" href="tail_harvest_dash_nfl.html">NFL</a></div>
 
@@ -212,6 +212,47 @@ details.sub[open] summary::before { content: "▼ "; }
 
 <h2>Parallel tune variants (band × delta grid, forward-walking)</h2>
 <p class=meta>Each row is a shadow strategy — the main bot checks its gates at every tick and records a virtual bet if they would pass. Ledgers are in <code>predict-market-bot/data/variant_&lt;name&gt;_ledger.csv</code>. Settlement via same gamma endpoint as real bets. Sort columns by clicking headers.</p>
-<div class=table-wrap><table><thead><tr><th>Variant</th><th>Market</th><th class=num>Band</th><th class=num>Δmin</th><th class=num>Bets</th><th class=num>Open</th><th class=num>W-L</th><th class=num>WR</th><th class=num>Req WR</th><th class=num>Edge</th><th class=num>PnL $</th><th class=num>ROI</th></tr></thead><tbody><tr><td colspan=12 style='color:#555'>(no variant data in scope=nfl yet — variants fire as the main bot ticks)</td></tr></tbody></table></div>
+
+<div style="margin:12px 0;display:flex;gap:16px;flex-wrap:wrap;align-items:center;font-size:12px;">
+  <label>Market <select id="varFilterMkt" onchange="applyVarFilters()" style="background:#11141a;color:#e8ecef;border:1px solid #333;padding:4px 8px;">
+    <option value="">(all)</option>
+    
+  </select></label>
+  <label>Band <select id="varFilterBand" onchange="applyVarFilters()" style="background:#11141a;color:#e8ecef;border:1px solid #333;padding:4px 8px;">
+    <option value="">(all)</option>
+    
+  </select></label>
+  <label>Δmin <select id="varFilterDelta" onchange="applyVarFilters()" style="background:#11141a;color:#e8ecef;border:1px solid #333;padding:4px 8px;">
+    <option value="">(all)</option>
+    
+  </select></label>
+  <label><input type="checkbox" id="varFilterHasBets" onchange="applyVarFilters()" checked> only variants with bets</label>
+  <span id="varRowCount" style="color:#6a7684;"></span>
+</div>
+<script>
+function applyVarFilters() {
+  var m = document.getElementById('varFilterMkt').value;
+  var b = document.getElementById('varFilterBand').value;
+  var d = document.getElementById('varFilterDelta').value;
+  var hasBets = document.getElementById('varFilterHasBets').checked;
+  var rows = document.querySelectorAll('#variantsTable tbody tr');
+  var shown = 0;
+  rows.forEach(function(row) {
+    var ok = true;
+    if (m && row.dataset.mkt !== m) ok = false;
+    if (b && row.dataset.band !== b) ok = false;
+    if (d && row.dataset.delta !== d) ok = false;
+    if (ok && hasBets) {
+      var betsTd = row.cells[4];
+      if (betsTd && parseInt(betsTd.textContent) === 0) ok = false;
+    }
+    row.style.display = ok ? '' : 'none';
+    if (ok) shown++;
+  });
+  document.getElementById('varRowCount').textContent = shown + ' of ' + rows.length + ' variants shown';
+}
+window.addEventListener('DOMContentLoaded', applyVarFilters);
+</script>
+<div class=table-wrap><table id="variantsTable"><thead><tr><th>Variant</th><th>Market</th><th class=num>Band</th><th class=num>Δmin</th><th class=num>Bets</th><th class=num>Open</th><th class=num>W-L</th><th class=num>WR</th><th class=num>Req WR</th><th class=num>Edge</th><th class=num>PnL $</th><th class=num>ROI</th></tr></thead><tbody><tr><td colspan=12 style='color:#555'>(no variant data in scope=nfl — variants fire as the main bot ticks)</td></tr></tbody></table></div>
 
 </body></html>
