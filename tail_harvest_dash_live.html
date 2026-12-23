@@ -67,9 +67,9 @@ details.sub[open] summary::before { content: "▼ "; }
 </script>
 </head>
 <body>
-<div style="background:#1a2030;padding:8px 14px;border-radius:4px;margin-bottom:12px;color:#ffb000;font-size:12px;">STATIC SNAPSHOT (venue: LIVE, scope: ALL) &middot; generated 2026-12-23 04:01:55 UTC &middot; auto-refresh every 2 minutes</div>
+<div style="background:#1a2030;padding:8px 14px;border-radius:4px;margin-bottom:12px;color:#ffb000;font-size:12px;">STATIC SNAPSHOT (venue: LIVE, scope: ALL) &middot; generated 2026-12-23 04:06:44 UTC &middot; auto-refresh every 2 minutes</div>
 <h1>Tail-Harvest Multi-Bot Dashboard</h1>
-<div class="meta">Refreshes every 5s · 2026-12-23T04:01:52+00:00 · Venue: <b>LIVE</b> · Scope filter: <b>ALL</b></div>
+<div class="meta">Refreshes every 5s · 2026-12-23T04:06:43+00:00 · Venue: <b>LIVE</b> · Scope filter: <b>ALL</b></div>
 
 <div class="scope-nav venue-nav"><span style="color:#6a7684;font-size:10px;margin-right:8px;">VENUE:</span><a class="" href="tail_harvest_dash.html">PAPER .com</a><a class="" href="tail_harvest_dash_paper_us.html">PAPER .us</a><a class="active" href="tail_harvest_dash_live.html">LIVE .us</a></div>
 <div class="venue-banner live">
@@ -79,31 +79,13 @@ details.sub[open] summary::before { content: "▼ "; }
 <div class="scope-nav"><a class="active" href="tail_harvest_dash_live.html">ALL</a><a class="" href="tail_harvest_dash_live_btc.html">BTC</a><a class="no-data" href="tail_harvest_dash_live_eth.html" title="No trades on this coin for the live venue yet">ETH</a><a class="no-data" href="tail_harvest_dash_live_xrp.html" title="No trades on this coin for the live venue yet">XRP</a><a class="no-data" href="tail_harvest_dash_live_hype.html" title="No trades on this coin for the live venue yet">HYPE</a><a class="no-data" href="tail_harvest_dash_live_bnb.html" title="No trades on this coin for the live venue yet">BNB</a><a class="no-data" href="tail_harvest_dash_live_doge.html" title="No trades on this coin for the live venue yet">DOGE</a><a class="no-data" href="tail_harvest_dash_live_sol.html" title="No trades on this coin for the live venue yet">SOL</a><a class="" href="tail_harvest_dash_live_nba.html">NBA</a><a class="" href="tail_harvest_dash_live_nfl.html">NFL</a></div><div style="color:#6a7684;font-size:10px;margin-top:4px;">Dimmed (ETH, XRP, HYPE, BNB, DOGE, SOL) = no live-venue trades yet; live trading is BTC-only. Switch venue to PAPER .COM or PAPER .US to see other coins.</div>
 
 
-<div class="summary" style="border:2px solid #4ade80;">
-  <div style="color:#4ade80;font-size:13px;font-weight:bold;text-transform:uppercase;margin-bottom:8px;">
-    🟢 LIVE BOT HEALTH — uptime 10m · WS ✓ connected
+<div class="summary" style="border:2px solid #ef4444;background:#2a0f0f;">
+  <div style="color:#ef4444;font-size:13px;font-weight:bold;text-transform:uppercase;margin-bottom:6px;">
+    ⚠ LIVE BOT NOT RUNNING
   </div>
-  <div class="tiles">
-    <div><div class="meta">Last ENTER</div><div class="big" style="font-size:16px;">-1437m54s ago</div></div>
-    <div><div class="meta">Last RESOLVED</div><div class="big" style="font-size:16px;">-1439m38s ago</div></div>
-    <div><div class="meta">429s in 15m</div><div class="big pos">0</div></div>
-    <div><div class="meta">Max backoff</div><div class="big pos">0s</div></div>
-    <div><div class="meta">Rejections</div><div class="big ">0</div></div>
-    <div><div class="meta">Status</div><div class="big pos" style="font-size:12px;">healthy — recent fires</div></div>
-  </div>
-  <div style="margin-top:10px;font-size:11px;">
-    <div style="color:#6a7684;text-transform:uppercase;font-size:10px;margin-bottom:4px;">Currently throttled slugs (REST 429 in last 15m):</div>
-    <span style='color:#6a7684;font-size:11px;'>(none in last 15m)</span>
-  </div>
-  <details style="margin-top:10px;">
-    <summary style="cursor:pointer;color:#6a7684;font-size:11px;">▸ Recent events (last 12)</summary>
-    <div style="margin-top:6px;padding:8px;background:#0d0d0d;border-radius:4px;max-height:280px;overflow-y:auto;">
-      <div class='pos' style='font-family:ui-monospace,monospace;font-size:10px;padding:1px 0;'>19:53:24    ENTER DOWN btc-5m cpc-btc-updown-5m-2026-12-23-0350z ask 0.910 delta -33.9300 target $47,035.9100 spot $47,001.9800 elapsed 204s (68%) [LIVE]</div><div class='pos' style='font-family:ui-monospace,monospace;font-size:10px;padding:1px 0;'>19:55:21    RESOLVED btc-5m cpc-btc-updown-5m-2026-12-23-0350z: NO — NO WON pnl $+0.097</div><div class='pos' style='font-family:ui-monospace,monospace;font-size:10px;padding:1px 0;'>19:58:00    ENTER DOWN btc-5m cpc-btc-updown-5m-2026-12-23-0355z ask 0.920 delta -41.8400 target $47,004.8200 spot $46,962.9800 elapsed 180s (60%) [LIVE]</div><div class='pos' style='font-family:ui-monospace,monospace;font-size:10px;padding:1px 0;'>20:00:16    RESOLVED btc-5m cpc-btc-updown-5m-2026-12-23-0355z: NO — NO WON pnl $+0.086</div>
-    </div>
-  </details>
-  <div style="margin-top:8px;color:#6a7684;font-size:10px;">
-    Rate-limit = 429 responses from polymarket.us REST (WS cap is ~4 slugs/connection; overflow uses REST, which is rate-limited).
-    <b>If "429s in 15m" &gt; 20 or status shows "windows possibly missed"</b>, bot is throttled and may skip trade opportunities.
+  <div style="color:#f4b2b2;font-size:12px;">
+    No python.exe matching <code>btc_updown_93_bot --live-prove</code>.
+    Restart with <code>scripts/btc_updown_93_bot.py --live-prove</code>.
   </div>
 </div>
 
@@ -196,7 +178,7 @@ details.sub[open] summary::before { content: "▼ "; }
 <h2>Bots</h2>
 
 <details class="bot-card" id="bot-updown_us" open>
-  <summary>BTC/ETH/XRP/HYPE/BNB/DOGE/SOL — Up/Down 93%  —  LIVE on polymarket.us <span class="status ">PID 56728</span></summary>
+  <summary>BTC/ETH/XRP/HYPE/BNB/DOGE/SOL — Up/Down 93%  —  LIVE on polymarket.us <span class="status dead">NOT RUNNING</span></summary>
   
 <div style="font-size:11px;color:#c9c9ff;margin-top:4px;line-height:1.8;background:#1a2030;padding:8px 12px;border-radius:4px;">
   <b style='color:#ffb000'>ACTIVE CONFIG</b> &nbsp; ·  Ask band: <b style="color:#4ade80">0.90-0.97</b>  ·  Stake: <b>$50.00</b>  ·  Time-remaining ≤ <b>150s</b>  ·  Δ ≥ <b>±$10</b>  ·  Cross-rule: <b style='color:#4ade80'>FORGIVE</b> <span style='color:#6a7684'>(0/2)</span> <span style='color:#6a7684'>fwd when |Δ|≥$30+past 50%</span>  ·  Dyn-floor (paper): <b>0.80-0.90</b>
@@ -225,7 +207,13 @@ details.sub[open] summary::before { content: "▼ "; }
   <details class="sub" id="obs-updown_us"><summary>Recent observations (2000 ticks, scope ALL)</summary>
     <div class="table-wrap"><table>
       <thead><tr><th>Time</th><th>Market</th><th class=num>Elapsed</th><th class=num>Spot</th><th class=num>Target</th><th class=num>Δ</th><th class=num>UP</th><th class=num>DN</th><th>Gates</th><th>State</th></tr></thead>
-      <tbody><tr class=''><td>04:01:53</td><td>btc-5m</td><td class=num>113</td><td class=num>46996.92</td><td class=num>46989.3</td><td class=num>7.62</td><td class=num>0.62</td><td class=num>0.4</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+      <tbody><tr class=''><td>04:03:28</td><td>btc-5m</td><td class=num>207</td><td class=num>46959.01</td><td class=num>46989.3</td><td class=num>-30.29</td><td class=num>0.27</td><td class=num>0.75</td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>04:03:12</td><td>btc-5m</td><td class=num>192</td><td class=num>46949.7</td><td class=num>46989.3</td><td class=num>-39.6</td><td class=num>0.29</td><td class=num>0.72</td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>04:02:57</td><td>btc-5m</td><td class=num>177</td><td class=num>46978.78</td><td class=num>46989.3</td><td class=num>-10.52</td><td class=num>0.41</td><td class=num>0.6</td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>04:02:41</td><td>btc-5m</td><td class=num>160</td><td class=num>46986.17</td><td class=num>46989.3</td><td class=num>-3.13</td><td class=num>0.56</td><td class=num>0.44999999999999996</td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>04:02:24</td><td>btc-5m</td><td class=num>144</td><td class=num>46989.14</td><td class=num>46989.3</td><td class=num>-0.16</td><td class=num>0.54</td><td class=num>0.47</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>04:02:08</td><td>btc-5m</td><td class=num>128</td><td class=num>46985.86</td><td class=num>46989.3</td><td class=num>-3.44</td><td class=num>0.55</td><td class=num>0.45999999999999996</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
+<tr class=''><td>04:01:53</td><td>btc-5m</td><td class=num>113</td><td class=num>46996.92</td><td class=num>46989.3</td><td class=num>7.62</td><td class=num>0.62</td><td class=num>0.4</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
 <tr class=''><td>04:01:38</td><td>btc-5m</td><td class=num>97</td><td class=num>46984.42</td><td class=num>46989.3</td><td class=num>-4.88</td><td class=num>0.5</td><td class=num>0.51</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
 <tr class=''><td>04:01:21</td><td>btc-5m</td><td class=num>81</td><td class=num>46997.67</td><td class=num>46989.3</td><td class=num>8.37</td><td class=num>0.56</td><td class=num>0.44999999999999996</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
 <tr class=''><td>04:01:05</td><td>btc-5m</td><td class=num>65</td><td class=num>46951.88</td><td class=num>46989.3</td><td class=num>-37.42</td><td class=num>0.32</td><td class=num>0.7</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
@@ -248,13 +236,7 @@ details.sub[open] summary::before { content: "▼ "; }
 <tr class=''><td>03:56:54</td><td>btc-5m</td><td class=num>113</td><td class=num>46970.65</td><td class=num>47004.82</td><td class=num>-34.17</td><td class=num>0.16</td><td class=num>0.85</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
 <tr class=''><td>03:56:38</td><td>btc-5m</td><td class=num>98</td><td class=num>46982.67</td><td class=num>47004.82</td><td class=num>-22.15</td><td class=num>0.22</td><td class=num>0.79</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
 <tr class=''><td>03:56:22</td><td>btc-5m</td><td class=num>81</td><td class=num>47000.7</td><td class=num>47004.82</td><td class=num>-4.12</td><td class=num>0.38</td><td class=num>0.63</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
-<tr class=''><td>03:56:05</td><td>btc-5m</td><td class=num>65</td><td class=num>46995.7</td><td class=num>47004.82</td><td class=num>-9.12</td><td class=num>0.26</td><td class=num>0.75</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
-<tr class=''><td>03:55:49</td><td>btc-5m</td><td class=num>49</td><td class=num>46995.02</td><td class=num>47004.82</td><td class=num>-9.8</td><td class=num>0.32</td><td class=num>0.69</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
-<tr class=''><td>03:55:33</td><td>btc-5m</td><td class=num>33</td><td class=num>46987.89</td><td class=num>47004.82</td><td class=num>-16.93</td><td class=num>0.28</td><td class=num>0.73</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
-<tr class=''><td>03:55:17</td><td>btc-5m</td><td class=num>17</td><td class=num>46993.77</td><td class=num>47004.82</td><td class=num>-11.05</td><td class=num>0.37</td><td class=num>0.64</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr>
-<tr class=''><td>03:55:03</td><td>btc-5m</td><td class=num>1</td><td class=num>47006.82</td><td class=num>47004.82</td><td class=num>2.0</td><td class=num></td><td class=num></td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#4ade80'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
-<tr class=''><td>03:54:58</td><td>btc-5m</td><td class=num>298</td><td class=num>47013.03</td><td class=num>47035.91</td><td class=num>-22.88</td><td class=num>0.01</td><td class=num>0.0</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr>
-<tr class=''><td>03:54:43</td><td>btc-5m</td><td class=num>283</td><td class=num>47011.87</td><td class=num>47035.91</td><td class=num>-24.04</td><td class=num>0.01</td><td class=num>0.0</td><td><span style='color:#4ade80'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#f87171'>B</span> </td><td></td></tr></tbody>
+<tr class=''><td>03:56:05</td><td>btc-5m</td><td class=num>65</td><td class=num>46995.7</td><td class=num>47004.82</td><td class=num>-9.12</td><td class=num>0.26</td><td class=num>0.75</td><td><span style='color:#f87171'>T</span> <span style='color:#f87171'>Δ</span> <span style='color:#f87171'>P</span> <span style='color:#f87171'>X</span> <span style='color:#4ade80'>B</span> </td><td></td></tr></tbody>
     </table></div>
   </details>
 
