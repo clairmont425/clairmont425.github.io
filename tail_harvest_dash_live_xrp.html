@@ -67,9 +67,9 @@ details.sub[open] summary::before { content: "▼ "; }
 </script>
 </head>
 <body>
-<div style="background:#1a2030;padding:8px 14px;border-radius:4px;margin-bottom:12px;color:#ffb000;font-size:12px;">STATIC SNAPSHOT (venue: LIVE, scope: XRP) &middot; generated 2026-12-24 16:01:59 UTC &middot; auto-refresh every 2 minutes</div>
+<div style="background:#1a2030;padding:8px 14px;border-radius:4px;margin-bottom:12px;color:#ffb000;font-size:12px;">STATIC SNAPSHOT (venue: LIVE, scope: XRP) &middot; generated 2026-12-24 16:57:19 UTC &middot; auto-refresh every 2 minutes</div>
 <h1>Tail-Harvest Multi-Bot Dashboard</h1>
-<div class="meta">Refreshes every 5s · 2026-12-24T16:01:57+00:00 · Venue: <b>LIVE</b> · Scope filter: <b>XRP</b></div>
+<div class="meta">Refreshes every 5s · 2026-12-24T16:57:18+00:00 · Venue: <b>LIVE</b> · Scope filter: <b>XRP</b></div>
 
 <div class="scope-nav venue-nav"><span style="color:#6a7684;font-size:10px;margin-right:8px;">VENUE:</span><a class="" href="tail_harvest_dash_xrp.html">PAPER .com</a><a class="" href="tail_harvest_dash_paper_us_xrp.html">PAPER .us</a><a class="active" href="tail_harvest_dash_live_xrp.html">LIVE .us</a></div>
 <div class="venue-banner live">
@@ -79,34 +79,13 @@ details.sub[open] summary::before { content: "▼ "; }
 <div class="scope-nav"><a class="" href="tail_harvest_dash_live.html">ALL</a><a class="" href="tail_harvest_dash_live_btc.html">BTC</a><a class="no-data" href="tail_harvest_dash_live_eth.html" title="No trades on this coin for the live venue yet">ETH</a><a class="active" href="tail_harvest_dash_live_xrp.html">XRP</a><a class="no-data" href="tail_harvest_dash_live_hype.html" title="No trades on this coin for the live venue yet">HYPE</a><a class="no-data" href="tail_harvest_dash_live_bnb.html" title="No trades on this coin for the live venue yet">BNB</a><a class="no-data" href="tail_harvest_dash_live_doge.html" title="No trades on this coin for the live venue yet">DOGE</a><a class="no-data" href="tail_harvest_dash_live_sol.html" title="No trades on this coin for the live venue yet">SOL</a><a class="" href="tail_harvest_dash_live_nba.html">NBA</a><a class="" href="tail_harvest_dash_live_nfl.html">NFL</a></div><div style="color:#6a7684;font-size:10px;margin-top:4px;">Dimmed (ETH, XRP, HYPE, BNB, DOGE, SOL) = no live-venue trades yet; live trading is BTC-only. Switch venue to PAPER .COM or PAPER .US to see other coins.</div>
 
 
-<div class="summary" style="border:2px solid #4ade80;">
-  <div style="color:#4ade80;font-size:13px;font-weight:bold;text-transform:uppercase;margin-bottom:8px;">
-    🟢 LIVE BOT HEALTH — uptime 21h 19m · WS ✗ disconnected
+<div class="summary" style="border:2px solid #ef4444;background:#2a0f0f;">
+  <div style="color:#ef4444;font-size:13px;font-weight:bold;text-transform:uppercase;margin-bottom:6px;">
+    ⚠ LIVE BOT NOT RUNNING
   </div>
-  <div class="tiles">
-    <div><div class="meta">Last ENTER</div><div class="big" style="font-size:16px;">1h 8m ago</div></div>
-    <div><div class="meta">Last RESOLVED</div><div class="big" style="font-size:16px;">1h 26m ago</div></div>
-    <div><div class="meta" title="Count of rate-limit (HTTP 429) responses from polymarket.us REST API in the last 15 minutes. These happen when the bot polls REST faster than the server allows. More than ~20 means the bot is being throttled and may miss trade opportunities.">Throttles (15m)</div><div class="big pos">0</div></div>
-    <div><div class="meta" title="Longest exponential backoff (sleep time) the bot had to apply after being throttled in the last 15 minutes. Larger values mean the server has been busy. 16s or more means we hit at least 4 escalations in a row.">Max backoff</div><div class="big pos">0s</div></div>
-    <div><div class="meta" title="Count of orders rejected by polymarket.us in the last 15 minutes (not fills refused by the market — actual API rejections).">Rejections</div><div class="big ">0</div></div>
-    <div><div class="meta" title="Bot's self-assessed health: healthy (recent fires), choppy (quiet but gates evaluating), or 'windows possibly missed' if throttling is heavy and no entries have fired for a long stretch.">Status</div><div class="big " style="font-size:12px;">quiet (no setups qualifying)</div></div>
-  </div>
-  <div style="margin-top:10px;font-size:11px;">
-    <div style="color:#6a7684;text-transform:uppercase;font-size:10px;margin-bottom:4px;">Currently throttled markets (slugs that got throttled in the last 15m):</div>
-    <span style='color:#6a7684;font-size:11px;'>(none in last 15m)</span>
-  </div>
-  <details style="margin-top:10px;">
-    <summary style="cursor:pointer;color:#6a7684;font-size:11px;">▸ Recent events (last 12)</summary>
-    <div style="margin-top:6px;padding:8px;background:#0d0d0d;border-radius:4px;max-height:280px;overflow-y:auto;">
-      <div class='pos' style='font-family:ui-monospace,monospace;font-size:10px;padding:1px 0;'>05:00:18    RESOLVED btc-5m cpc-btc-updown-5m-2026-12-24-1255z: YES — YES WON pnl $+5.102</div><div class='pos' style='font-family:ui-monospace,monospace;font-size:10px;padding:1px 0;'>05:14:17    ENTER DOWN btc-5m cpc-btc-updown-5m-2026-12-24-1310z ask 0.970 delta -49.2500 target $48,522.1800 spot $48,472.9300 elapsed 256s (85%) [LIVE]</div><div class='pos' style='font-family:ui-monospace,monospace;font-size:10px;padding:1px 0;'>05:15:17    RESOLVED btc-5m cpc-btc-updown-5m-2026-12-24-1310z: NO — NO WON pnl $+3.030</div><div class='pos' style='font-family:ui-monospace,monospace;font-size:10px;padding:1px 0;'>05:28:00    ENTER UP btc-5m cpc-btc-updown-5m-2026-12-24-1325z ask 0.940 delta +131.2800 target $48,427.8500 spot $48,559.1300 elapsed 180s (60%) [LIVE]</div><div class='pos' style='font-family:ui-monospace,monospace;font-size:10px;padding:1px 0;'>05:30:18    RESOLVED btc-5m cpc-btc-updown-5m-2026-12-24-1325z: YES — YES WON pnl $+6.060</div><div class='pos' style='font-family:ui-monospace,monospace;font-size:10px;padding:1px 0;'>06:23:00    ENTER DOWN btc-5m cpc-btc-updown-5m-2026-12-24-1420z ask 0.960 delta -56.4800 target $48,484.1400 spot $48,427.6600 elapsed 180s (60%) [LIVE]</div><div class='pos' style='font-family:ui-monospace,monospace;font-size:10px;padding:1px 0;'>06:25:22    RESOLVED btc-5m cpc-btc-updown-5m-2026-12-24-1420z: NO — NO WON pnl $+4.255</div><div class='pos' style='font-family:ui-monospace,monospace;font-size:10px;padding:1px 0;'>06:33:01    ENTER DOWN btc-5m cpc-btc-updown-5m-2026-12-24-1430z ask 0.930 delta -168.1900 target $48,339.6300 spot $48,171.4400 elapsed 181s (60%) [LIVE]</div><div class='pos' style='font-family:ui-monospace,monospace;font-size:10px;padding:1px 0;'>06:35:18    RESOLVED btc-5m cpc-btc-updown-5m-2026-12-24-1430z: NO — NO WON pnl $+7.070</div><div class='pos' style='font-family:ui-monospace,monospace;font-size:10px;padding:1px 0;'>06:53:00    ENTER UP btc-5m cpc-btc-updown-5m-2026-12-24-1450z ask 0.970 delta +214.0600 target $48,748.7200 spot $48,962.7800 elapsed 180s (60%) [LIVE]</div><div class='neg' style='font-family:ui-monospace,monospace;font-size:10px;padding:1px 0;'>06:53:02    [US] bg: order EH5GFJ3017S0 terminal &#x27;ORDER_STATE_REJECTED&#x27; filled=0.0</div><div class='neg' style='font-family:ui-monospace,monospace;font-size:10px;padding:1px 0;'>06:55:14    SKIP LEDGER btc-5m cpc-btc-updown-5m-2026-12-24-1450z: order EH5GFJ3017S0 never filled (phantom entry prevented)</div>
-    </div>
-  </details>
-  <div style="margin-top:8px;color:#6a7684;font-size:10px;">
-    <b>Throttles (15m)</b> = count of rate-limit (HTTP 429) responses from polymarket.us REST API in the last 15 min.
-    These happen when the bot polls REST faster than the server allows (limit ~20 req/sec). Throttles only hit REST,
-    not WebSocket — WS is unlimited, but has a ~4-slug-per-connection cap. When more markets are watched than WS can hold,
-    the overflow falls back to REST, which can throttle.
-    <b>If Throttles (15m) &gt; 20 or Status shows "windows possibly missed"</b>, bot is being throttled and may skip trade opportunities.
+  <div style="color:#f4b2b2;font-size:12px;">
+    No python.exe matching <code>btc_updown_93_bot --live-prove</code>.
+    Restart with <code>scripts/btc_updown_93_bot.py --live-prove</code>.
   </div>
 </div>
 
@@ -203,7 +182,7 @@ details.sub[open] summary::before { content: "▼ "; }
 <h2>Bots</h2>
 
 <details class="bot-card" id="bot-updown_us" open>
-  <summary>BTC/ETH/XRP/HYPE/BNB/DOGE/SOL — Up/Down 93%  —  LIVE on polymarket.us <span class="status ">PID 47304</span></summary>
+  <summary>BTC/ETH/XRP/HYPE/BNB/DOGE/SOL — Up/Down 93%  —  LIVE on polymarket.us <span class="status dead">NOT RUNNING</span></summary>
   
 <div style="font-size:11px;color:#c9c9ff;margin-top:4px;line-height:1.8;background:#1a2030;padding:8px 12px;border-radius:4px;">
   <b style='color:#ffb000'>ACTIVE CONFIG</b> &nbsp; ·  Ask band: <b style="color:#4ade80">0.90-0.97</b>  ·  Stake: <b>$50.00</b>  ·  Windows: <span style='color:#8a8a9a'>btc-5m@50%·paper</span>, <span style='color:#8a8a9a'>btc-15m@67%·paper</span>, <span style='color:#8a8a9a'>btc-1h@67%·paper</span>, <span style='color:#8a8a9a'>eth-5m@50%·paper</span>, <span style='color:#8a8a9a'>eth-15m@67%·paper</span>  ·  Time-remaining ≤ <b>150s</b>  ·  Δ ≥ <b>±$10</b>  ·  Cross-rule: <b style='color:#4ade80'>FORGIVE</b> <span style='color:#6a7684'>(0/2)</span> <span style='color:#6a7684'>fwd when |Δ|≥$30+past 50%</span>  ·  Dyn-floor (paper): <b>0.80-0.90</b>
