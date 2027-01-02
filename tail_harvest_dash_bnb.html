@@ -67,9 +67,9 @@ details.sub[open] summary::before { content: "▼ "; }
 </script>
 </head>
 <body>
-<div style="background:#1a2030;padding:8px 14px;border-radius:4px;margin-bottom:12px;color:#ffb000;font-size:12px;">STATIC SNAPSHOT (venue: LIVE_DONUT, scope: BNB) &middot; generated 2027-01-02 05:49:43 UTC &middot; auto-refresh every 2 minutes</div>
+<div style="background:#1a2030;padding:8px 14px;border-radius:4px;margin-bottom:12px;color:#ffb000;font-size:12px;">STATIC SNAPSHOT (venue: LIVE_DONUT, scope: BNB) &middot; generated 2027-01-02 05:54:18 UTC &middot; auto-refresh every 2 minutes</div>
 <h1>Tail-Harvest Multi-Bot Dashboard</h1>
-<div class="meta">Refreshes every 5s · 2027-01-02T05:49:39+00:00 · Venue: <b>LIVE_DONUT</b> · Scope filter: <b>BNB</b></div>
+<div class="meta">Refreshes every 5s · 2027-01-02T05:54:06+00:00 · Venue: <b>LIVE_DONUT</b> · Scope filter: <b>BNB</b></div>
 
 <div class="scope-nav venue-nav"><span style="color:#6a7684;font-size:10px;margin-right:8px;">VENUE:</span><a class="" href="tail_harvest_dash_bnb.html">PAPER .com</a><a class="" href="tail_harvest_dash_paper_us_bnb.html">PAPER .us</a><a class="" href="tail_harvest_dash_live_bnb.html">LIVE .us</a><a class="active" href="/?scope=bnb&venue=live_donut">LIVE .us DONUT</a></div>
 <div class="venue-banner live">
@@ -79,34 +79,13 @@ details.sub[open] summary::before { content: "▼ "; }
 <div class="scope-nav"><a class="" href="/?venue=live_donut">ALL</a><a class="no-data" href="/?scope=btc&venue=live_donut" title="No trades on this coin for the live_donut venue yet">BTC</a><a class="no-data" href="/?scope=eth&venue=live_donut" title="No trades on this coin for the live_donut venue yet">ETH</a><a class="no-data" href="/?scope=xrp&venue=live_donut" title="No trades on this coin for the live_donut venue yet">XRP</a><a class="no-data" href="/?scope=hype&venue=live_donut" title="No trades on this coin for the live_donut venue yet">HYPE</a><a class="active" href="/?scope=bnb&venue=live_donut">BNB</a><a class="no-data" href="/?scope=doge&venue=live_donut" title="No trades on this coin for the live_donut venue yet">DOGE</a><a class="no-data" href="/?scope=sol&venue=live_donut" title="No trades on this coin for the live_donut venue yet">SOL</a><a class="" href="/?scope=nba&venue=live_donut">NBA</a><a class="" href="/?scope=nfl&venue=live_donut">NFL</a></div>
 
 
-<div class="summary" style="border:2px solid #4ade80;">
-  <div style="color:#4ade80;font-size:13px;font-weight:bold;text-transform:uppercase;margin-bottom:8px;">
-    🟢 LIVE BOT HEALTH — uptime 1h 42m · WS ✗ disconnected
+<div class="summary" style="border:2px solid #ef4444;background:#2a0f0f;">
+  <div style="color:#ef4444;font-size:13px;font-weight:bold;text-transform:uppercase;margin-bottom:6px;">
+    ⚠ LIVE BOT NOT RUNNING
   </div>
-  <div class="tiles">
-    <div><div class="meta">Last ENTER</div><div class="big" style="font-size:16px;">—</div></div>
-    <div><div class="meta">Last RESOLVED</div><div class="big" style="font-size:16px;">—</div></div>
-    <div><div class="meta" title="Count of rate-limit (HTTP 429) responses from polymarket.us REST API in the last 15 minutes. These happen when the bot polls REST faster than the server allows. More than ~20 means the bot is being throttled and may miss trade opportunities.">Throttles (15m)</div><div class="big pos">0</div></div>
-    <div><div class="meta" title="Longest exponential backoff (sleep time) the bot had to apply after being throttled in the last 15 minutes. Larger values mean the server has been busy. 16s or more means we hit at least 4 escalations in a row.">Max backoff</div><div class="big pos">0s</div></div>
-    <div><div class="meta" title="Count of orders rejected by polymarket.us in the last 15 minutes (not fills refused by the market — actual API rejections).">Rejections</div><div class="big ">0</div></div>
-    <div><div class="meta" title="Bot's self-assessed health: healthy (recent fires), choppy (quiet but gates evaluating), or 'windows possibly missed' if throttling is heavy and no entries have fired for a long stretch.">Status</div><div class="big " style="font-size:12px;">—</div></div>
-  </div>
-  <div style="margin-top:10px;font-size:11px;">
-    <div style="color:#6a7684;text-transform:uppercase;font-size:10px;margin-bottom:4px;">Currently throttled markets (slugs that got throttled in the last 15m):</div>
-    <span style='color:#6a7684;font-size:11px;'>(none in last 15m)</span>
-  </div>
-  <details style="margin-top:10px;">
-    <summary style="cursor:pointer;color:#6a7684;font-size:11px;">▸ Recent events (last 12)</summary>
-    <div style="margin-top:6px;padding:8px;background:#0d0d0d;border-radius:4px;max-height:280px;overflow-y:auto;">
-      <div style='color:#6a7684;font-size:11px;'>(no recent events — bot just started or quiet)</div>
-    </div>
-  </details>
-  <div style="margin-top:8px;color:#6a7684;font-size:10px;">
-    <b>Throttles (15m)</b> = count of rate-limit (HTTP 429) responses from polymarket.us REST API in the last 15 min.
-    These happen when the bot polls REST faster than the server allows (limit ~20 req/sec). Throttles only hit REST,
-    not WebSocket — WS is unlimited, but has a ~4-slug-per-connection cap. When more markets are watched than WS can hold,
-    the overflow falls back to REST, which can throttle.
-    <b>If Throttles (15m) &gt; 20 or Status shows "windows possibly missed"</b>, bot is being throttled and may skip trade opportunities.
+  <div style="color:#f4b2b2;font-size:12px;">
+    No python.exe matching <code>btc_updown_93_bot --live-prove</code>.
+    Restart with <code>scripts/btc_updown_93_bot.py --live-prove</code>.
   </div>
 </div>
 
